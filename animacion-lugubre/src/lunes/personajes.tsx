@@ -96,6 +96,20 @@ export const EddaCabeza: React.FC<GestoCara & { id: string }> = ({ id, cierre, m
   </g>
 );
 
+// Gorro de fiesta, en coordenadas de la cabeza (encima del flequillo)
+export const GorroFiesta: React.FC<{ caido?: number }> = ({ caido = 0 }) => (
+  <g transform={`rotate(${16 + caido * 30} 975 225)`}>
+    <path d="M885,598 L890,222 M1062,598 L1058,222" stroke="#9a92a8" strokeWidth="3" fill="none" opacity="0.8" />
+    <path d="M880,225 L975,-70 L1068,225 Z" fill="#ff8fc0" stroke="#000" strokeWidth="6" />
+    <path d="M915,120 L1030,120 M940,40 L1005,40" stroke="#f2d04a" strokeWidth="14" />
+    {[[930, 190], [1010, 180], [975, 80], [960, 160], [1030, 205]].map(([x, y], i) => (
+      <circle key={i} cx={x} cy={y} r="9" fill="#7ac6ff" stroke="#000" strokeWidth="2" />
+    ))}
+    <path d="M870,228 C930,212 1020,212 1078,228" stroke="#000" strokeWidth="5" fill="none" />
+    <circle cx="975" cy="-78" r="24" fill="#f2d04a" stroke="#000" strokeWidth="5" />
+  </g>
+);
+
 // Busto: abrigo, bufanda y broche. Coordenadas del mismo sistema que la cabeza.
 export const EddaBusto: React.FC = () => (
   <g>
@@ -116,8 +130,8 @@ export const EddaBusto: React.FC = () => (
 );
 
 // Edda de cuerpo entero, en coordenadas locales con los pies en (0,0) y ~900 px de alto
-export const EddaCuerpo: React.FC<GestoCara & { id: string; brazos?: "juntas" | "colgando" | "cordel" | "libro" | "caja"; paso?: number }> = ({
-  id, brazos = "colgando", paso = 0, ...gesto
+export const EddaCuerpo: React.FC<GestoCara & { id: string; sombrero?: boolean; brazos?: "juntas" | "colgando" | "cordel" | "libro" | "caja" | "alfiler" | "percha" | "izquierdo"; paso?: number }> = ({
+  id, brazos = "colgando", paso = 0, sombrero = false, ...gesto
 }) => {
   const pierna = Math.sin(paso) * 14;
   return (
@@ -185,9 +199,27 @@ export const EddaCuerpo: React.FC<GestoCara & { id: string; brazos?: "juntas" | 
           </g>
         </>
       )}
+      {brazos === "alfiler" && (
+        <>
+          <Dedo d="M-62,-540 C-96,-460 -104,-400 -100,-330" grosor={20} color={PALETA.ciruela} />
+          <Dedo d="M62,-540 C120,-560 150,-640 150,-720" grosor={20} color={PALETA.ciruela} />
+          <circle cx="150" cy="-728" r="15" fill={PALETA.piel} stroke="#000" strokeWidth="4" />
+          <path d="M150,-740 L150,-800" stroke="#c9ccd6" strokeWidth="5" />
+          <circle cx="150" cy="-740" r="6" fill="#b01c2e" />
+        </>
+      )}
+      {brazos === "izquierdo" && <Dedo d="M-62,-540 C-96,-460 -104,-400 -100,-330" grosor={20} color={PALETA.ciruela} />}
+      {brazos === "percha" && (
+        <>
+          <Dedo d="M-62,-540 C-96,-460 -104,-400 -100,-330" grosor={20} color={PALETA.ciruela} />
+          <Dedo d="M62,-540 C130,-560 190,-570 250,-566" grosor={20} color={PALETA.ciruela} />
+          <circle cx="262" cy="-566" r="15" fill={PALETA.piel} stroke="#000" strokeWidth="4" />
+        </>
+      )}
       {/* Cabeza */}
       <g transform="translate(-336 -742) scale(0.35)">
         <EddaCabeza id={id} {...gesto} />
+        {sombrero && <GorroFiesta />}
       </g>
     </g>
   );
@@ -259,7 +291,9 @@ export const Vela: React.FC<{ luz: number; llama?: number; alto?: number }> = ({
 );
 
 // Mamá: silueta alta y estirada con moño, ojos blancos
-export const Mama: React.FC<{ santiguarse?: number; susto?: number; llora?: number }> = ({ santiguarse = 0, susto = 0, llora = -1 }) => {
+export const Mama: React.FC<{ santiguarse?: number; susto?: number; llora?: number; come?: number; globo?: boolean }> = ({
+  santiguarse = 0, susto = 0, llora = -1, come = -1, globo = false,
+}) => {
   const mano = santiguarse > 0 ? [[0, -560], [0, -470], [-30, -515], [30, -515]][Math.floor(santiguarse * 4) % 4] : null;
   return (
     <g>
@@ -277,7 +311,24 @@ export const Mama: React.FC<{ santiguarse?: number; susto?: number; llora?: numb
             return <circle key={`${s}${k}`} cx={s * (18 + t * 120)} cy={-706 + t * 40 + t * t * 260} r={9 - t * 3} fill="#8fc3e6" stroke="#000" strokeWidth="2" />;
           }),
         )}
-      {mano ? (
+      {come >= 0 ? (
+        (() => {
+          const k = (Math.sin(come * 0.35) + 1) / 2;
+          const hx = 130 - k * 120, hy = -380 - k * 290;
+          return (
+            <>
+              <path d="M-56,-600 C-80,-480 -86,-400 -84,-320" stroke="#08070b" strokeWidth="22" fill="none" strokeLinecap="round" />
+              <path d={`M56,-600 C${100 - k * 20},-${500 + k * 60} ${hx + 20},${hy + 60} ${hx},${hy}`} stroke="#08070b" strokeWidth="22" fill="none" strokeLinecap="round" />
+              <path d={`M${hx - 14},${hy - 6} c8,-14 20,-4 28,-12`} stroke="#f08a1c" strokeWidth="11" fill="none" strokeLinecap="round" opacity={k > 0.9 ? 0 : 1} />
+            </>
+          );
+        })()
+      ) : globo ? (
+        <>
+          <path d="M-56,-600 C-80,-480 -86,-400 -84,-320" stroke="#08070b" strokeWidth="22" fill="none" strokeLinecap="round" />
+          <path d="M56,-600 C100,-650 120,-720 130,-780" stroke="#08070b" strokeWidth="22" fill="none" strokeLinecap="round" />
+        </>
+      ) : mano ? (
         <path d={`M50,-600 C70,-560 40,-540 ${mano[0]},${mano[1]}`} stroke="#08070b" strokeWidth="22" fill="none" strokeLinecap="round" />
       ) : susto > 0 ? (
         <>

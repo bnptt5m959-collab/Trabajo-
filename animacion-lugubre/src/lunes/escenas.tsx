@@ -64,9 +64,10 @@ export const LuzVela: React.FC<{ cx: string; cy: string; luz: number; id: string
 export const Retrato: React.FC<PropsEscena & {
   conCaja?: boolean; mueca?: number; sinParpadeo?: boolean; zoom?: [number, number]; titulo?: number; cejas?: number;
   textoTitulo?: string; rubor?: (f: number) => number; cierreBase?: (f: number) => number; mirada?: (f: number) => number;
+  sobreCabeza?: (f: number) => React.ReactNode; encima?: (f: number) => React.ReactNode;
 }> = ({
   desde, dur, conCaja = false, mueca = 0, sinParpadeo = false, zoom = [1, 1.06], titulo = -1, cejas = 0,
-  textoTitulo = "Diario de Edda #1", rubor, cierreBase, mirada,
+  textoTitulo = "Diario de Edda #1", rubor, cierreBase, mirada, sobreCabeza, encima,
 }) => {
   const frame = useCurrentFrame();
   const datosVoz = useContext(VozContexto);
@@ -97,6 +98,7 @@ export const Retrato: React.FC<PropsEscena & {
           <g transform={`translate(-420 ${180 + respira})`}>
             <EddaBusto />
             <EddaCabeza id={`cab${desde}`} cierre={cierre} voz={voz} mueca={mueca} cejas={cejas} rubor={rubor ? rubor(frame) : 0} mx={mirada ? mirada(frame) : 0} />
+            {sobreCabeza?.(frame)}
           </g>
           {conCaja && (
             <g transform={`translate(540 ${1500 + respira})`}>
@@ -112,6 +114,7 @@ export const Retrato: React.FC<PropsEscena & {
           <g transform="translate(930 1700)">
             <Vela luz={luz} alto={220} />
           </g>
+          {encima?.(frame)}
         </g>
         <LuzVela cx="86%" cy="85%" luz={luz} id={`lv${desde}`} />
       </Lienzo>

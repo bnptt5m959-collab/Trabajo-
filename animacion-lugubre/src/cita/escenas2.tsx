@@ -6,23 +6,24 @@ import { Pablo } from "../lunes/secundarios";
 import { Fundir, Lienzo, LuzVela, PapelPintado, PropsEscena, camara } from "../lunes/escenas";
 
 // Pablo de cuerpo entero (piernas y brazos), pies en (0,0)
-const PabloCuerpo: React.FC<{ frame: number; saluda?: boolean; corre?: boolean; sudor?: number; susto?: number; ramo?: React.ReactNode }> = ({
-  frame, saluda = false, corre = false, sudor = 0, susto = 0, ramo,
+export const PabloCuerpo: React.FC<{ frame: number; saluda?: boolean; corre?: boolean; sudor?: number; susto?: number; ramo?: React.ReactNode; traje?: boolean }> = ({
+  frame, saluda = false, corre = false, sudor = 0, susto = 0, ramo, traje = false,
 }) => {
+  const manga = traje ? "#16141c" : "#5e6a4a";
   const z = corre ? Math.sin(frame * 0.9) * 30 : 0;
   return (
     <g>
       <Dedo d={`M-40,-260 L${-40 + z},0`} grosor={30} color="#3a3f52" />
       <Dedo d={`M40,-260 L${40 - z},0`} grosor={30} color="#3a3f52" />
       <g transform="translate(0 -230)">
-        <Pablo susto={susto} />
+        <Pablo susto={susto} traje={traje} />
       </g>
       {saluda ? (
-        <Dedo d={`M100,-500 L170,-600 L${200 + Math.sin(frame * 0.5) * 30},-720`} grosor={26} color="#5e6a4a" />
+        <Dedo d={`M100,-500 L170,-600 L${200 + Math.sin(frame * 0.5) * 30},-720`} grosor={26} color={manga} />
       ) : (
-        <Dedo d={`M100,-500 L${130 + z * 0.5},-380`} grosor={26} color="#5e6a4a" />
+        <Dedo d={`M100,-500 L${130 + z * 0.5},-380`} grosor={26} color={manga} />
       )}
-      <Dedo d={`M-100,-500 L${-130 - z * 0.5},-380`} grosor={26} color="#5e6a4a" />
+      <Dedo d={`M-100,-500 L${-130 - z * 0.5},-380`} grosor={26} color={manga} />
       {ramo}
       <path d={`M90,${-690 + sudor * 60} c-12,18 -12,30 0,30 c12,0 12,-12 0,-30 Z`} fill="#bfe3f2" stroke="#000" strokeWidth="3" opacity={sudor > 0 ? 1 : 0} />
     </g>

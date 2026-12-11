@@ -13,7 +13,7 @@ const preparar = (lista: P[], correcciones: Record<string, string>) => {
     const limpio = w.replace(/[.,:]/g, "");
     if (correcciones[limpio]) w = w.replace(limpio, correcciones[limpio]);
     else if (correcciones[limpio.toLowerCase()]) w = w.toLowerCase().replace(limpio.toLowerCase(), correcciones[limpio.toLowerCase()]);
-    if (i > 0 && arr[i - 1].w === "Era") w = w.toLowerCase();
+    if (i > 0 && arr[i - 1].w === "Era" && /^Lunes/.test(w)) w = w.toLowerCase();
     return { ...p, w };
   });
   // Agrupa en bloques de hasta 3 palabras, cortando en signos de puntuación

@@ -5,6 +5,7 @@ import { BannerTikTok } from "./BannerTikTok";
 import { MyComposition } from "./Composition";
 import { DURACION_LUNES, FPS, Lunes } from "./lunes/Lunes";
 import { Cita, DURACION_CITA } from "./cita/Cita";
+import { Cumple, DURACION_CUMPLE } from "./cumple/Cumple";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -26,6 +27,15 @@ export const RemotionRoot: React.FC = () => {
         id="Cita"
         component={Cita}
         durationInFrames={DURACION_CITA}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="Cumple"
+        component={Cumple}
+        durationInFrames={DURACION_CUMPLE}
         fps={FPS}
         width={1080}
         height={1920}

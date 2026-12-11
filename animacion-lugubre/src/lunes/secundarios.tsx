@@ -18,9 +18,15 @@ const CabezaSimple: React.FC<{
   </g>
 );
 
-export const Pablo: React.FC<{ susto?: number }> = ({ susto = 0 }) => (
+export const Pablo: React.FC<{ susto?: number; traje?: boolean }> = ({ susto = 0, traje = false }) => (
   <g>
-    <path d="M-120,0 L-100,-300 C-60,-340 60,-340 100,-300 L120,0 Z" fill="#5e6a4a" stroke="#000" strokeWidth="5" />
+    <path d="M-120,0 L-100,-300 C-60,-340 60,-340 100,-300 L120,0 Z" fill={traje ? "#16141c" : "#5e6a4a"} stroke="#000" strokeWidth="5" />
+    {traje && (
+      <>
+        <path d="M-40,-318 L0,-220 L40,-318 Z" fill="#e9e6ee" stroke="#000" strokeWidth="4" />
+        <path d="M0,-300 L-12,-280 L0,-160 L12,-280 Z" fill="#050507" stroke="#000" strokeWidth="3" />
+      </>
+    )}
     <g transform={`translate(${-susto * 30} -420) rotate(${-susto * 10})`}>
       <CabezaSimple
         id="pablo" piel="#e0c8b4" cierre={susto > 0.5 ? 0 : 0.15} mx={susto * 12} boca={susto > 0.5 ? "o" : "sonrisa"}
