@@ -76,7 +76,7 @@ const Ataud: React.FC<{ alegre?: boolean; frame?: number; silbato?: number }> = 
   </g>
 );
 
-const Pañuelo: React.FC<{ x: number; y: number; frame: number }> = ({ x, y, frame }) => (
+export const Pañuelo: React.FC<{ x: number; y: number; frame: number }> = ({ x, y, frame }) => (
   <path transform={`translate(${x} ${y}) rotate(${Math.sin(frame * 0.15) * 5})`} d="M-10,0 L60,-10 C70,60 50,120 70,170 L-40,180 C-20,120 -30,60 -10,0 Z" fill="#0b0a10" stroke="#4a4458" strokeWidth="4" />
 );
 

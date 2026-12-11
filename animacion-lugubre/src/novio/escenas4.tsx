@@ -27,7 +27,7 @@ const BrazoOjos: React.FC<{ k: number }> = ({ k }) =>
   );
 
 // Ojos brillantes de ilusión (coordenadas de la cabeza)
-const OjosBrillo: React.FC<{ k: number; frame: number }> = ({ k, frame }) =>
+export const OjosBrillo: React.FC<{ k: number; frame: number }> = ({ k, frame }) =>
   k <= 0 ? null : (
     <g opacity={k}>
       {[880, 1040].map((x) => (

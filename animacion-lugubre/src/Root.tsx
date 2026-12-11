@@ -8,6 +8,7 @@ import { Cita, DURACION_CITA } from "./cita/Cita";
 import { Cumple, DURACION_CUMPLE } from "./cumple/Cumple";
 import { DURACION_NOVIO, Novio } from "./novio/Novio";
 import { DURACION_PSICO, Psico } from "./psico/Psico";
+import { DURACION_FUNERARIA, Funeraria } from "./funeraria/Funeraria";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -56,6 +57,15 @@ export const RemotionRoot: React.FC = () => {
         id="Psico"
         component={Psico}
         durationInFrames={DURACION_PSICO}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="Funeraria"
+        component={Funeraria}
+        durationInFrames={DURACION_FUNERARIA}
         fps={FPS}
         width={1080}
         height={1920}

@@ -2,7 +2,7 @@ import React from "react";
 import { Dedo, Ojo } from "./personajes";
 
 // Cabeza genérica de personaje secundario, centrada en (0,0), radio ~110
-const CabezaSimple: React.FC<{
+export const CabezaSimple: React.FC<{
   id: string; piel: string; cierre: number; mx?: number; boca?: "o" | "linea" | "sonrisa" | "nervios"; pelo: React.ReactNode; extra?: React.ReactNode;
 }> = ({ id, piel, cierre, mx = 0, boca = "linea", pelo, extra }) => (
   <g>
