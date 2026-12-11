@@ -5,29 +5,35 @@ import PALABRAS from "../palabras.json";
 
 type P = { w: string; s: number; e: number };
 
-const CORRECCIONES: Record<string, string> = { alfeizar: "alféizar", hamster: "hámster" };
+const CORRECCIONES_1: Record<string, string> = { alfeizar: "alféizar", hamster: "hámster" };
 
-const palabras: P[] = (PALABRAS as P[]).map((p, i, arr) => {
-  let w = p.w;
-  const limpio = w.toLowerCase().replace(/[.,:]/g, "");
-  if (CORRECCIONES[limpio]) w = w.toLowerCase().replace(limpio, CORRECCIONES[limpio]);
-  if (i > 0 && arr[i - 1].w === "Era") w = w.toLowerCase();
-  return { ...p, w };
-});
-
-// Agrupa en bloques de hasta 3 palabras, cortando en signos de puntuación
-const bloques: P[][] = [];
-let actual: P[] = [];
-for (const p of palabras) {
-  actual.push(p);
-  if (actual.length >= 3 || /[.,:?!]$/.test(p.w)) {
-    bloques.push(actual);
-    actual = [];
+const preparar = (lista: P[], correcciones: Record<string, string>) => {
+  const palabras: P[] = lista.map((p, i, arr) => {
+    let w = p.w;
+    const limpio = w.replace(/[.,:]/g, "");
+    if (correcciones[limpio]) w = w.replace(limpio, correcciones[limpio]);
+    else if (correcciones[limpio.toLowerCase()]) w = w.toLowerCase().replace(limpio.toLowerCase(), correcciones[limpio.toLowerCase()]);
+    if (i > 0 && arr[i - 1].w === "Era") w = w.toLowerCase();
+    return { ...p, w };
+  });
+  // Agrupa en bloques de hasta 3 palabras, cortando en signos de puntuación
+  const bloques: P[][] = [];
+  let actual: P[] = [];
+  for (const p of palabras) {
+    actual.push(p);
+    if (actual.length >= 3 || /[.,:?!]$/.test(p.w)) {
+      bloques.push(actual);
+      actual = [];
+    }
   }
-}
-if (actual.length) bloques.push(actual);
+  if (actual.length) bloques.push(actual);
+  return bloques;
+};
 
-export const Subtitulos: React.FC = () => {
+const BLOQUES_1 = preparar(PALABRAS as P[], CORRECCIONES_1);
+
+export const Subtitulos: React.FC<{ palabras?: P[]; correcciones?: Record<string, string> }> = ({ palabras, correcciones = {} }) => {
+  const bloques = React.useMemo(() => (palabras ? preparar(palabras, correcciones) : BLOQUES_1), [palabras, correcciones]);
   const frame = useCurrentFrame();
   const t = frame / 30;
   const idx = bloques.findIndex((b, i) => {

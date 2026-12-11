@@ -1,11 +1,13 @@
-import React from "react";
+import React, { createContext } from "react";
 import { interpolate } from "remotion";
 import { PALETA, clamp, espiral } from "../comun";
 import BOCA from "../boca.json";
 
 // Amplitud de la voz en un fotograma global (para mover la boca)
-export const vozEn = (frameGlobal: number) => {
-  const v = (BOCA as number[])[Math.max(0, Math.min(BOCA.length - 1, Math.round(frameGlobal)))] ?? 0;
+export const VozContexto = createContext<number[]>(BOCA as number[]);
+
+export const vozEn = (frameGlobal: number, datos: number[] = BOCA as number[]) => {
+  const v = datos[Math.max(0, Math.min(datos.length - 1, Math.round(frameGlobal)))] ?? 0;
   return v < 0.12 ? 0 : Math.min(1, v * 1.2);
 };
 
@@ -55,10 +57,10 @@ export const Ojo: React.FC<{
   );
 };
 
-export type GestoCara = { cierre: number; mx?: number; my?: number; voz?: number; mueca?: number; cejas?: number };
+export type GestoCara = { cierre: number; mx?: number; my?: number; voz?: number; mueca?: number; cejas?: number; rubor?: number };
 
 // Cabeza de Edda, centrada en torno a (960, 430). Incluye cuello.
-export const EddaCabeza: React.FC<GestoCara & { id: string }> = ({ id, cierre, mx = 0, my = 0, voz = 0, mueca = 0, cejas = 0 }) => (
+export const EddaCabeza: React.FC<GestoCara & { id: string }> = ({ id, cierre, mx = 0, my = 0, voz = 0, mueca = 0, cejas = 0, rubor = 0 }) => (
   <g>
     <defs>
       <linearGradient id={`${id}piel`} x1="0" x2="1" y1="0" y2="0">
@@ -73,6 +75,8 @@ export const EddaCabeza: React.FC<GestoCara & { id: string }> = ({ id, cierre, m
     <path d="M928,600 L926,740 L994,740 L992,600 Z" fill={`url(#${id}piel)`} stroke="#000" strokeWidth="5" />
     {/* Cara */}
     <path d="M760,380 C755,230 1165,230 1160,380 C1158,500 1060,620 960,640 C860,620 762,500 760,380 Z" fill={`url(#${id}piel)`} stroke="#000" strokeWidth="6" />
+    <ellipse cx="840" cy="520" rx="46" ry="24" fill="#e07a9a" opacity={rubor * 0.8} />
+    <ellipse cx="1080" cy="520" rx="46" ry="24" fill="#e07a9a" opacity={rubor * 0.8} />
     <Ojo cx={880} cy={430} id={`${id}oi`} cierre={cierre} mx={mx} my={my} />
     <Ojo cx={1040} cy={430} id={`${id}od`} cierre={cierre} mx={mx} my={my} />
     {/* Cejas tristes (cejas>0 = más alzadas) */}
@@ -255,7 +259,7 @@ export const Vela: React.FC<{ luz: number; llama?: number; alto?: number }> = ({
 );
 
 // Mamá: silueta alta y estirada con moño, ojos blancos
-export const Mama: React.FC<{ santiguarse?: number; susto?: number }> = ({ santiguarse = 0, susto = 0 }) => {
+export const Mama: React.FC<{ santiguarse?: number; susto?: number; llora?: number }> = ({ santiguarse = 0, susto = 0, llora = -1 }) => {
   const mano = santiguarse > 0 ? [[0, -560], [0, -470], [-30, -515], [30, -515]][Math.floor(santiguarse * 4) % 4] : null;
   return (
     <g>
@@ -266,6 +270,13 @@ export const Mama: React.FC<{ santiguarse?: number; susto?: number }> = ({ santi
       <circle cx="-18" cy="-706" r={8 + susto * 8} fill="#f2efe6" />
       <circle cx="18" cy="-706" r={8 + susto * 8} fill="#f2efe6" />
       {susto > 0 && <ellipse cx="0" cy="-662" rx={8} ry={6 + susto * 12} fill="#f2efe6" />}
+      {llora >= 0 &&
+        [-1, 1].map((s) =>
+          [0, 1, 2, 3, 4].map((k) => {
+            const t = ((llora * 0.08 + k / 5) % 1);
+            return <circle key={`${s}${k}`} cx={s * (18 + t * 120)} cy={-706 + t * 40 + t * t * 260} r={9 - t * 3} fill="#8fc3e6" stroke="#000" strokeWidth="2" />;
+          }),
+        )}
       {mano ? (
         <path d={`M50,-600 C70,-560 40,-540 ${mano[0]},${mano[1]}`} stroke="#08070b" strokeWidth="22" fill="none" strokeLinecap="round" />
       ) : susto > 0 ? (

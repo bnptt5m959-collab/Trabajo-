@@ -1,13 +1,13 @@
-import React from "react";
+import React, { useContext } from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
 import { FiltroHervir, PALETA, clamp, espiral, fuenteMano, fuenteTitulo, parpadeoVela } from "../comun";
-import { CajaLunes, Dedo, EddaBusto, EddaCabeza, EddaCuerpo, Gato, Mama, Polilla, Vela, cierreAuto, vozEn } from "./personajes";
+import { CajaLunes, Dedo, EddaBusto, EddaCabeza, EddaCuerpo, Gato, Mama, Polilla, Vela, VozContexto, cierreAuto, vozEn } from "./personajes";
 import { Loro, Marta, Pablo, Perro, Psicologa } from "./secundarios";
 
 export type PropsEscena = { desde: number; dur: number };
 
 // Cámara: lista de [frame, cx, cy, zoom]; interpola y centra (cx,cy) en pantalla
-const camara = (frame: number, claves: [number, number, number, number][]) => {
+export const camara = (frame: number, claves: [number, number, number, number][]) => {
   const fs = claves.map((c) => c[0]);
   const op = { ...clamp, easing: (x: number) => x * x * (3 - 2 * x) };
   if (claves.length === 1) {
@@ -20,7 +20,7 @@ const camara = (frame: number, claves: [number, number, number, number][]) => {
   return `translate(540 960) scale(${z}) translate(${-cx} ${-cy})`;
 };
 
-const Lienzo: React.FC<{ id: string; children: React.ReactNode; fondo?: string; fuerza?: number }> = ({ id, children, fondo = PALETA.noche, fuerza = 2.5 }) => (
+export const Lienzo: React.FC<{ id: string; children: React.ReactNode; fondo?: string; fuerza?: number }> = ({ id, children, fondo = PALETA.noche, fuerza = 2.5 }) => (
   <AbsoluteFill style={{ backgroundColor: fondo }}>
     <svg width="100%" height="100%" viewBox="0 0 1080 1920">
       <FiltroHervir id={id} fuerza={fuerza} />
@@ -29,7 +29,7 @@ const Lienzo: React.FC<{ id: string; children: React.ReactNode; fondo?: string; 
   </AbsoluteFill>
 );
 
-const Fundir: React.FC<{ dur: number; entrada?: number; salida?: number }> = ({ dur, entrada = 4, salida = 4 }) => {
+export const Fundir: React.FC<{ dur: number; entrada?: number; salida?: number }> = ({ dur, entrada = 4, salida = 4 }) => {
   const frame = useCurrentFrame();
   return (
     <AbsoluteFill
@@ -38,7 +38,7 @@ const Fundir: React.FC<{ dur: number; entrada?: number; salida?: number }> = ({ 
   );
 };
 
-const PapelPintado: React.FC<{ color?: string; raya?: string }> = ({ color = "#1b1826", raya = "#15131e" }) => (
+export const PapelPintado: React.FC<{ color?: string; raya?: string }> = ({ color = "#1b1826", raya = "#15131e" }) => (
   <>
     <rect width="1080" height="1920" fill={color} />
     {Array.from({ length: 14 }).map((_, i) => (
@@ -47,7 +47,7 @@ const PapelPintado: React.FC<{ color?: string; raya?: string }> = ({ color = "#1
   </>
 );
 
-const LuzVela: React.FC<{ cx: string; cy: string; luz: number; id: string; fuerza?: number }> = ({ cx, cy, luz, id, fuerza = 0.5 }) => (
+export const LuzVela: React.FC<{ cx: string; cy: string; luz: number; id: string; fuerza?: number }> = ({ cx, cy, luz, id, fuerza = 0.5 }) => (
   <>
     <defs>
       <radialGradient id={id} cx={cx} cy={cy} r="70%">
@@ -61,13 +61,19 @@ const LuzVela: React.FC<{ cx: string; cy: string; luz: number; id: string; fuerz
 );
 
 // ---------- Retrato (gancho, nombres, "por eso lo quiero", final) ----------
-export const Retrato: React.FC<PropsEscena & { conCaja?: boolean; mueca?: number; sinParpadeo?: boolean; zoom?: [number, number]; titulo?: number; cejas?: number }> = ({
+export const Retrato: React.FC<PropsEscena & {
+  conCaja?: boolean; mueca?: number; sinParpadeo?: boolean; zoom?: [number, number]; titulo?: number; cejas?: number;
+  textoTitulo?: string; rubor?: (f: number) => number; cierreBase?: (f: number) => number; mirada?: (f: number) => number;
+}> = ({
   desde, dur, conCaja = false, mueca = 0, sinParpadeo = false, zoom = [1, 1.06], titulo = -1, cejas = 0,
+  textoTitulo = "Diario de Edda #1", rubor, cierreBase, mirada,
 }) => {
   const frame = useCurrentFrame();
+  const datosVoz = useContext(VozContexto);
   const luz = parpadeoVela(frame + desde);
-  const voz = vozEn(frame + desde);
-  const cierre = sinParpadeo ? 0.38 : cierreAuto(frame, 0.38, desde % 7);
+  const voz = vozEn(frame + desde, datosVoz);
+  const base = cierreBase ? cierreBase(frame) : 0.38;
+  const cierre = sinParpadeo ? base : cierreAuto(frame, base, desde % 7);
   const z = interpolate(frame, [0, dur], zoom, clamp);
   const respira = Math.sin((frame + desde) * 0.08) * 4;
   return (
@@ -90,7 +96,7 @@ export const Retrato: React.FC<PropsEscena & { conCaja?: boolean; mueca?: number
           </g>
           <g transform={`translate(-420 ${180 + respira})`}>
             <EddaBusto />
-            <EddaCabeza id={`cab${desde}`} cierre={cierre} voz={voz} mueca={mueca} cejas={cejas} />
+            <EddaCabeza id={`cab${desde}`} cierre={cierre} voz={voz} mueca={mueca} cejas={cejas} rubor={rubor ? rubor(frame) : 0} mx={mirada ? mirada(frame) : 0} />
           </g>
           {conCaja && (
             <g transform={`translate(540 ${1500 + respira})`}>
@@ -119,7 +125,7 @@ export const Retrato: React.FC<PropsEscena & { conCaja?: boolean; mueca?: number
               scale: String(interpolate(frame, [titulo, titulo + 8], [1.2, 1], clamp)),
             }}
           >
-            Diario de Edda #1
+            {textoTitulo}
           </div>
         </AbsoluteFill>
       )}
