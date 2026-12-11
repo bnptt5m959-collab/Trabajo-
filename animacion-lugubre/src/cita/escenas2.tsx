@@ -30,7 +30,7 @@ export const PabloCuerpo: React.FC<{ frame: number; saluda?: boolean; corre?: bo
   );
 };
 
-const Ramo: React.FC<{ marchito: number }> = ({ marchito }) => {
+export const Ramo: React.FC<{ marchito: number }> = ({ marchito }) => {
   const colores = ["#e8445a", "#f2c23a", "#ff7ab8", "#7ac6ff", "#ff9a3a"];
   const gris = (c: string) => (marchito > 0.5 ? "#6b6460" : c);
   return (
@@ -179,7 +179,7 @@ export const Flores: React.FC<PropsEscena> = ({ desde, dur }) => {
   );
 };
 
-const Lapida: React.FC<{ x: number; y: number; s: number; r?: number; texto?: string[] }> = ({ x, y, s, r = 0, texto }) => (
+export const Lapida: React.FC<{ x: number; y: number; s: number; r?: number; texto?: string[] }> = ({ x, y, s, r = 0, texto }) => (
   <g transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`}>
     <path d="M-110,0 L-110,-220 C-110,-330 110,-330 110,-220 L110,0 Z" fill="#6f6a72" stroke="#000" strokeWidth="7" />
     <path d="M-80,-60 L80,-60" stroke="#4a4650" strokeWidth="4" />
@@ -189,7 +189,7 @@ const Lapida: React.FC<{ x: number; y: number; s: number; r?: number; texto?: st
   </g>
 );
 
-const Cuervo: React.FC<{ graznido: number }> = ({ graznido }) => (
+export const Cuervo: React.FC<{ graznido: number }> = ({ graznido }) => (
   <g>
     <path d="M-50,0 C-60,-60 30,-80 50,-30 L90,-10 L40,0 Z" fill="#050507" />
     <circle cx="40" cy="-50" r="24" fill="#050507" />

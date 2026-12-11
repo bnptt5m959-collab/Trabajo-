@@ -82,7 +82,9 @@ export const Loro: React.FC<{ pico: number }> = ({ pico }) => (
   </g>
 );
 
-export const Psicologa: React.FC<{ frame: number; mira: number; sudor: number }> = ({ frame, mira, sudor }) => (
+export const Psicologa: React.FC<{ frame: number; mira: number; sudor: number; llora?: boolean; chorro?: number; delantal?: boolean }> = ({
+  frame, mira, sudor, llora = false, chorro = 0, delantal = false,
+}) => (
   <g>
     <path d="M-200,0 C-190,-200 -150,-280 0,-290 C150,-280 190,-200 200,0 Z" fill="#a08a4a" stroke="#000" strokeWidth="5" />
     <path d="M-40,-286 L0,-200 L40,-286" fill="#e9e1cf" stroke="#000" strokeWidth="4" />
@@ -106,6 +108,20 @@ export const Psicologa: React.FC<{ frame: number; mira: number; sudor: number }>
         }
       />
     </g>
-    <Dedo d="M-150,-200 C-170,-120 -110,-60 -40,-70" grosor={30} color="#a08a4a" />
+    {delantal && <path d="M-110,-250 L110,-250 L130,0 L-130,0 Z" fill="#6a8a4a" stroke="#000" strokeWidth="5" />}
+    <Dedo d="M-150,-200 C-170,-120 -110,-60 -40,-70" grosor={30} color={delantal ? "#6a8a4a" : "#a08a4a"} />
+    {chorro > 0 &&
+      Array.from({ length: 8 }).map((_, i) => {
+        const t = (frame * 0.05 + i / 8) % 1;
+        const x = (i % 2 ? 1 : -1) * (80 + (i % 4) * 22) + (i % 2 ? 1 : -1) * t * 60;
+        return <path key={i} d={`M${x},${-520 + t * 220} c-10,15 -10,25 0,25 c10,0 10,-10 0,-25 Z`} fill="#bfe3f2" stroke="#000" strokeWidth="3" opacity={chorro * (1 - t * 0.5)} />;
+      })}
+    {llora &&
+      [-1, 1].map((s) =>
+        [0, 1, 2, 3, 4].map((k) => {
+          const t = (frame * 0.07 + k / 5) % 1;
+          return <circle key={`${s}${k}`} cx={s * (44 + t * 140)} cy={-431 + t * 50 + t * t * 300} r={10 - t * 3} fill="#8fc3e6" stroke="#000" strokeWidth="2" />;
+        }),
+      )}
   </g>
 );
