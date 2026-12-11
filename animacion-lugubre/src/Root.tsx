@@ -1,6 +1,7 @@
 import { Composition, Still } from "remotion";
 import { Perfil } from "./Perfil";
 import { Banner } from "./Banner";
+import { BannerTikTok } from "./BannerTikTok";
 import { MyComposition } from "./Composition";
 import { DURACION_LUNES, FPS, Lunes } from "./lunes/Lunes";
 import { Cita, DURACION_CITA } from "./cita/Cita";
@@ -11,6 +12,7 @@ export const RemotionRoot: React.FC = () => {
       <MyComposition />
       <Still id="Perfil" component={Perfil} width={1080} height={1080} />
       <Still id="Banner" component={Banner} width={2560} height={1440} />
+      <Still id="BannerTikTok" component={BannerTikTok} width={3240} height={1920} />
       <Composition
         id="Lunes"
         component={Lunes}
