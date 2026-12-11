@@ -30,7 +30,7 @@ export const Titulo: React.FC<{ texto: string; desde: number }> = ({ texto, desd
 };
 
 // Ataúd horizontal visto de lado. Centro de la base en (0,0), ~840 de largo
-const AtaudLado: React.FC<{ abierto?: boolean; color?: string; children?: React.ReactNode; tapaDelante?: boolean }> = ({
+export const AtaudLado: React.FC<{ abierto?: boolean; color?: string; children?: React.ReactNode; tapaDelante?: boolean }> = ({
   abierto = true, color = "#6a3a1e", children, tapaDelante = true,
 }) => (
   <g>
