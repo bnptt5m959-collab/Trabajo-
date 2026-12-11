@@ -130,8 +130,8 @@ export const EddaBusto: React.FC = () => (
 );
 
 // Edda de cuerpo entero, en coordenadas locales con los pies en (0,0) y ~900 px de alto
-export const EddaCuerpo: React.FC<GestoCara & { id: string; sombrero?: boolean; brazos?: "juntas" | "colgando" | "cordel" | "libro" | "caja" | "alfiler" | "percha" | "izquierdo"; paso?: number }> = ({
-  id, brazos = "colgando", paso = 0, sombrero = false, ...gesto
+export const EddaCuerpo: React.FC<GestoCara & { id: string; sombrero?: boolean; extraCabeza?: React.ReactNode; brazos?: "juntas" | "colgando" | "cordel" | "libro" | "caja" | "alfiler" | "percha" | "izquierdo"; paso?: number }> = ({
+  id, brazos = "colgando", paso = 0, sombrero = false, extraCabeza, ...gesto
 }) => {
   const pierna = Math.sin(paso) * 14;
   return (
@@ -220,6 +220,7 @@ export const EddaCuerpo: React.FC<GestoCara & { id: string; sombrero?: boolean; 
       <g transform="translate(-336 -742) scale(0.35)">
         <EddaCabeza id={id} {...gesto} />
         {sombrero && <GorroFiesta />}
+        {extraCabeza}
       </g>
     </g>
   );
@@ -291,19 +292,29 @@ export const Vela: React.FC<{ luz: number; llama?: number; alto?: number }> = ({
 );
 
 // Mamá: silueta alta y estirada con moño, ojos blancos
-export const Mama: React.FC<{ santiguarse?: number; susto?: number; llora?: number; come?: number; globo?: boolean }> = ({
-  santiguarse = 0, susto = 0, llora = -1, come = -1, globo = false,
-}) => {
+export const Mama: React.FC<{
+  santiguarse?: number; susto?: number; llora?: number; come?: number; globo?: boolean; vestido?: string; labios?: number; niega?: number; sonrisa?: number;
+}> = ({ santiguarse = 0, susto = 0, llora = -1, come = -1, globo = false, vestido, labios = 0, niega = 0, sonrisa = 0 }) => {
   const mano = santiguarse > 0 ? [[0, -560], [0, -470], [-30, -515], [30, -515]][Math.floor(santiguarse * 4) % 4] : null;
   return (
     <g>
       <path d="M-60,-620 C-90,-400 -120,-180 -130,0 L130,0 C120,-180 90,-400 60,-620 Z" fill="#08070b" />
+      {vestido && (
+        <g>
+          <path d="M-62,-600 C-90,-400 -124,-180 -134,0 L134,0 C124,-180 90,-400 62,-600 C30,-570 -30,-570 -62,-600 Z" fill={vestido} stroke="#000" strokeWidth="5" />
+          <path d="M-134,0 L-110,-30 L-90,0 L-70,-30 L-50,0 L-30,-30 L-10,0 L10,-30 L30,0 L50,-30 L70,0 L90,-30 L110,0 L134,0" fill="none" stroke="#000" strokeWidth="3" opacity="0.5" />
+        </g>
+      )}
       <path d="M-20,-640 L20,-640 L22,-600 L-22,-600 Z" fill="#08070b" />
-      <ellipse cx="0" cy="-700" rx="52" ry="66" fill="#08070b" />
-      <circle cx="0" cy="-778" r="34" fill="#08070b" />
-      <circle cx="-18" cy="-706" r={8 + susto * 8} fill="#f2efe6" />
-      <circle cx="18" cy="-706" r={8 + susto * 8} fill="#f2efe6" />
-      {susto > 0 && <ellipse cx="0" cy="-662" rx={8} ry={6 + susto * 12} fill="#f2efe6" />}
+      <g transform={`translate(${niega * 22} 0) rotate(${niega * 6} 0 -640)`}>
+        <ellipse cx="0" cy="-700" rx="52" ry="66" fill="#08070b" />
+        <circle cx="0" cy="-778" r="34" fill="#08070b" />
+        <circle cx="-18" cy="-706" r={8 + susto * 8} fill="#f2efe6" />
+        <circle cx="18" cy="-706" r={8 + susto * 8} fill="#f2efe6" />
+        {susto > 0 && <ellipse cx="0" cy="-662" rx={8} ry={6 + susto * 12} fill="#f2efe6" />}
+        {labios > 0 && <path d="M-16,-664 Q0,-674 16,-664 Q0,-648 -16,-664 Z" fill="#d0142c" opacity={labios} />}
+        {sonrisa > 0 && <path d="M-26,-668 Q0,-640 26,-668" stroke="#f2efe6" strokeWidth="6" fill="none" strokeLinecap="round" opacity={sonrisa} />}
+      </g>
       {llora >= 0 &&
         [-1, 1].map((s) =>
           [0, 1, 2, 3, 4].map((k) => {
@@ -363,5 +374,58 @@ export const Gato: React.FC<{ fase: number; sentado?: boolean }> = ({ fase, sent
     </g>
     <path d={sentado ? `M50,-20 C110,-30 120,-90 ${100 + Math.sin(fase) * 6},-140` : `M-108,-50 C-170,-60 -180,-140 ${-150 + Math.sin(fase) * 8},-180`} stroke="#050507" strokeWidth="14" fill="none" strokeLinecap="round" />
     <path d={sentado ? espiral(100, -150, 1.2, 14) : espiral(-150, -190, 1.2, 14)} stroke="#050507" strokeWidth="9" fill="none" />
+  </g>
+);
+
+// Fermín: enterrador alto y triste. Pies en (0,0), ~1200 px de alto
+export const Fermin: React.FC<{ cierre?: number; mx?: number; habla?: number; gira?: number; sombrero?: boolean; brazos?: "colgando" | "mesa" }> = ({
+  cierre = 0.45, mx = 0, habla = 0, gira = 0, sombrero = true, brazos = "colgando",
+}) => (
+  <g>
+    {[-1, 1].map((s) => (
+      <g key={s}>
+        <rect x={s * 34 - 14} y="-440" width="28" height="420" fill="#121016" stroke="#000" strokeWidth="4" />
+        <path d={`M${s * 34 - 20},-24 L${s * 34 + 18 + s * 16},-24 C${s * 34 + 30 + s * 16},-24 ${s * 34 + 40 + s * 16},-10 ${s * 34 + 40 + s * 16},0 L${s * 34 - 22},0 Z`} fill="#050507" />
+      </g>
+    ))}
+    <path d="M-90,-860 C-110,-700 -120,-520 -100,-380 L100,-380 C120,-520 110,-700 90,-860 C40,-880 -40,-880 -90,-860 Z" fill="#16141c" stroke="#000" strokeWidth="5" />
+    <path d="M-40,-870 L0,-720 L40,-870 Z" fill="#e3e1e6" stroke="#000" strokeWidth="4" />
+    <path d="M0,-850 L-12,-830 L0,-700 L12,-830 Z" fill="#050507" stroke="#000" strokeWidth="3" />
+    <path d="M-50,-760 L-20,-600 M50,-760 L20,-600" stroke="#000" strokeWidth="4" />
+    <circle cx="-40" cy="-800" r="10" fill="#5a1d2e" stroke="#000" strokeWidth="2" />
+    {brazos === "colgando" ? (
+      <>
+        <Dedo d="M-88,-840 C-118,-720 -126,-600 -120,-470" grosor={24} color="#16141c" />
+        <Dedo d="M88,-840 C118,-720 126,-600 120,-470" grosor={24} color="#16141c" />
+        <circle cx="-120" cy="-458" r="16" fill="#c9cfc4" stroke="#000" strokeWidth="4" />
+        <circle cx="120" cy="-458" r="16" fill="#c9cfc4" stroke="#000" strokeWidth="4" />
+      </>
+    ) : (
+      <>
+        <Dedo d="M-88,-840 C-118,-720 -110,-640 -60,-610" grosor={24} color="#16141c" />
+        <Dedo d="M88,-840 C118,-720 110,-640 60,-610" grosor={24} color="#16141c" />
+      </>
+    )}
+    <rect x="-18" y="-920" width="36" height="60" fill="#c9cfc4" stroke="#000" strokeWidth="4" />
+    <g transform={`rotate(${gira} 0 -900)`}>
+      <ellipse cx="0" cy="-1010" rx="72" ry="108" fill="#c9cfc4" stroke="#000" strokeWidth="5" />
+      <Ojo cx={-28} cy={-1030} r={24} id="ferI" cierre={cierre} mx={mx} />
+      <Ojo cx={28} cy={-1030} r={24} id="ferD" cierre={cierre} mx={mx} />
+      <path d="M-58,-1074 L-12,-1066 M58,-1074 L12,-1066" stroke="#000" strokeWidth="6" strokeLinecap="round" />
+      <path d="M0,-1010 C-6,-980 -10,-966 6,-962" stroke="#5b6058" strokeWidth="4" fill="none" strokeLinecap="round" />
+      {habla > 0.05 ? (
+        <ellipse cx="0" cy="-938" rx="12" ry={3 + habla * 10} fill="#1a0d18" stroke="#000" strokeWidth="3" />
+      ) : (
+        <path d="M-20,-934 Q0,-942 20,-934" stroke="#1a0d18" strokeWidth="4" fill="none" strokeLinecap="round" />
+      )}
+      <path d="M-74,-1030 C-80,-1130 80,-1130 74,-1030 C60,-1090 10,-1100 0,-1080 C-10,-1100 -60,-1090 -74,-1030 Z" fill="#0b0a10" stroke="#000" strokeWidth="4" />
+      {sombrero && (
+        <g>
+          <rect x="-110" y="-1112" width="220" height="16" rx="6" fill="#050507" />
+          <path d="M-62,-1110 L-58,-1290 L58,-1290 L62,-1110 Z" fill="#0b0a10" stroke="#2a2730" strokeWidth="4" />
+          <rect x="-60" y="-1146" width="120" height="20" fill="#3a2f40" />
+        </g>
+      )}
+    </g>
   </g>
 );
