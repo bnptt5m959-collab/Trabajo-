@@ -1,0 +1,28 @@
+DIARIO DE EDDA #9 — LA BODA
+(Texto para MiniMax, voz castellana. Las pausas van entre <# #>)
+
+Querido diario. <#0.6#>
+Mamá se casa con Fermín. <#0.4#> El de la funeraria. <#0.8#>
+Me ha pedido que sea su dama de honor. <#0.5#> He aceptado. <#0.4#> Por el vestido negro. <#0.9#>
+
+La boda es en la capilla del cementerio. <#0.4#> Fermín consiguió descuento. <#0.4#> Trabaja allí. <#0.9#>
+
+Llegaron los invitados. <#0.4#> Mi abuela Remedios vino en primera fila. <#0.4#> Dijo que quería ver de cerca a su cuarto yerno. <#0.5#> Por si acaso. <#0.9#>
+
+Pablo trajo flores. <#0.4#> Crisantemos. <#0.4#> Le dije que eran perfectas. <#0.4#> Se las había comprado a Fermín. <#0.9#>
+
+La psicóloga también vino. <#0.4#> Lloró durante toda la ceremonia. <#0.5#> Mamá cree que era de emoción. <#0.4#> Yo sé que era por mí. <#0.9#>
+
+Llevé los anillos en una caja pequeñita. <#0.4#> Con Lunes dentro. <#0.4#> Para que no se sintiera excluido. <#0.9#>
+
+El cura preguntó si alguien se oponía. <#0.6#> Levanté la mano. <#0.5#> Solo para ver qué pasaba. <#0.5#> Mamá me miró como miran las viudas. <#0.4#> La bajé. <#0.9#>
+
+Dijeron: hasta que la muerte os separe. <#0.5#> Fermín sonrió. <#0.4#> Es la parte de su trabajo que más le gusta. <#0.9#>
+
+En el banquete, Fermín me dio un discurso. <#0.4#> Dijo que no quiere ser mi padre. <#0.4#> Solo alguien que me cuide. <#0.6#> Le dije que ya tengo a Lunes. <#0.4#> Pero que puede ser el segundo. <#0.9#>
+
+Mamá lanzó el ramo. <#0.5#> Lo cogió la abuela. <#0.5#> Todos aplaudieron. <#0.4#> El quinto marido ya está en camino. <#0.9#>
+
+Ahora somos una familia de tres. <#0.4#> Cuatro, si cuentas a Lunes. <#0.5#> Cinco, si cuentas a la abuela. <#0.4#> Aunque ella siempre cuenta hacia atrás. <#1.0#>
+
+Fin de la temporada. <#0.4#> Nadie ha muerto. <#0.6#> Todavía.
