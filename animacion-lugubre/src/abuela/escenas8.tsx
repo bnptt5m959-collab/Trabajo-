@@ -102,7 +102,7 @@ const Enfermera: React.FC<{ frame: number; sonrisa: boolean; maleta?: boolean; c
   </g>
 );
 
-const Anciano: React.FC<{ id: string; x: number; y: number; palido: number; pelo?: string; ropa: string }> = ({ id, x, y, palido, pelo = "#d8d4dc", ropa }) => (
+export const Anciano: React.FC<{ id: string; x: number; y: number; palido: number; pelo?: string; ropa: string }> = ({ id, x, y, palido, pelo = "#d8d4dc", ropa }) => (
   <g transform={`translate(${x} ${y}) scale(0.6)`}>
     <path d="M-120,0 L-100,-280 C-60,-310 60,-310 100,-280 L120,0 Z" fill={ropa} stroke="#000" strokeWidth="5" />
     <g transform="translate(0 -400)">
