@@ -17,6 +17,7 @@ import { DURACION_SOLA, Sola } from "./sola/Sola";
 import { DURACION_FIEBRE, Fiebre } from "./fiebre/Fiebre";
 import { Ballet, DURACION_BALLET } from "./ballet/Ballet";
 import { DURACION_NOTAS, Notas } from "./notas/Notas";
+import { DURACION_PELUQUERIA, Peluqueria } from "./peluqueria/Peluqueria";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -138,6 +139,15 @@ export const RemotionRoot: React.FC = () => {
         id="Notas"
         component={Notas}
         durationInFrames={DURACION_NOTAS}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="Peluqueria"
+        component={Peluqueria}
+        durationInFrames={DURACION_PELUQUERIA}
         fps={FPS}
         width={1080}
         height={1920}

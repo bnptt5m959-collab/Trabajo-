@@ -11,7 +11,7 @@ const aparece = (g: number, a: number, d = 10) => interpolate(g, [a, a + d], [0,
 // ---------- Piezas ----------
 
 // Adulto genérico: pies en (0,0), cabeza en (0,-720)
-const Adulto: React.FC<{ id: string; frame: number; ropa: string; pelo: React.ReactNode; piel?: string; boca?: "o" | "linea" | "sonrisa" | "nervios"; cierre?: number; brazos?: "abajo" | "arriba" | "papel"; extra?: React.ReactNode; pantalon?: string }> = ({
+export const Adulto: React.FC<{ id: string; frame: number; ropa: string; pelo: React.ReactNode; piel?: string; boca?: "o" | "linea" | "sonrisa" | "nervios"; cierre?: number; brazos?: "abajo" | "arriba" | "papel"; extra?: React.ReactNode; pantalon?: string }> = ({
   id, frame, ropa, pelo, piel = "#e6c7a8", boca = "linea", cierre, brazos = "abajo", extra, pantalon = "#3a3448",
 }) => (
   <g>
