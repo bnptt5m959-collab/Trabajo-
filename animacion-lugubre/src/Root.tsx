@@ -15,6 +15,7 @@ import { Abuela, DURACION_ABUELA } from "./abuela/Abuela";
 import { Boda, DURACION_BODA } from "./boda/Boda";
 import { DURACION_SOLA, Sola } from "./sola/Sola";
 import { DURACION_FIEBRE, Fiebre } from "./fiebre/Fiebre";
+import { Ballet, DURACION_BALLET } from "./ballet/Ballet";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -118,6 +119,15 @@ export const RemotionRoot: React.FC = () => {
         id="Fiebre"
         component={Fiebre}
         durationInFrames={DURACION_FIEBRE}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="Ballet"
+        component={Ballet}
+        durationInFrames={DURACION_BALLET}
         fps={FPS}
         width={1080}
         height={1920}
