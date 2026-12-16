@@ -31,6 +31,7 @@ import { DURACION_MUSICA, Musica } from "./musica/Musica";
 import { DURACION_PUERTAS, Puertas } from "./puertas/Puertas";
 import { DURACION_NAVIDAD, Navidad } from "./navidad/Navidad";
 import { DURACION_INTERNET, Internet } from "./internet/Internet";
+import { DURACION_GATO, Gato } from "./gato/Gato";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -278,6 +279,15 @@ export const RemotionRoot: React.FC = () => {
         id="Internet"
         component={Internet}
         durationInFrames={DURACION_INTERNET}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="Gato"
+        component={Gato}
+        durationInFrames={DURACION_GATO}
         fps={FPS}
         width={1080}
         height={1920}
