@@ -28,7 +28,7 @@ const Celeste: React.FC<{ frame: number; boca?: Boca; brazos?: "abajo" | "arriba
   <Adulto id="celeste20" frame={frame} ropa={negro ? "#1b1424" : PASTEL} pantalon={negro ? "#1b1424" : "#f4efe0"} piel={mascarilla ? "#9adf8a" : "#f6dcc8"} boca={boca} brazos={brazos} cierre={cierre}
     pelo={
       <g>
-        <path d="M-120,-20 C-150,-170 150,-170 120,-20 L140,220 L90,180 L60,230 L-60,230 L-90,180 L-140,220 Z" fill="#f2d890" stroke="#000" strokeWidth="5" />
+        <path d="M-105,-20 C-145,60 -145,160 -125,240 L-85,225 C-100,140 -98,60 -92,0 Z M105,-20 C145,60 145,160 125,240 L85,225 C100,140 98,60 92,0 Z" fill="#f2d890" stroke="#000" strokeWidth="5" />
         <path d="M-105,-20 C-115,-140 115,-140 105,-20 C70,-90 -70,-90 -105,-20 Z" fill="#f2d890" stroke="#000" strokeWidth="5" />
         <path d="M-40,-110 L-60,-150 L-20,-130 Z M40,-110 L60,-150 L20,-130 Z" fill={negro ? "#1b1424" : "#f27aa8"} stroke="#000" strokeWidth="3" />
       </g>
@@ -98,7 +98,7 @@ export const Prima: React.FC<PropsEscena> = ({ desde, dur }) => {
           <g transform="translate(540 900)">
             <Movil w={720} h={1380}>
               <circle cx="0" cy="-460" r="120" fill={PASTEL} stroke="#000" strokeWidth="5" />
-              <g transform="translate(0 -430) scale(0.42)"><Celeste frame={frame} /></g>
+              <g transform="translate(0 -360) scale(0.28)"><Celeste frame={frame} /></g>
               <text y="-280" textAnchor="middle" fontFamily={fuenteTitulo} fontWeight="700" fontSize="50" fill="#1b1424">@celeste.bonita</text>
               <text y="-210" textAnchor="middle" fontFamily={fuenteMano} fontSize="32" fill="#1b1424" opacity={aparece(g, 156)}>17 años</text>
               {g >= 208 && (
@@ -259,7 +259,7 @@ export const Comentarios: React.FC<PropsEscena> = ({ desde, dur }) => {
               )}
               {preguntan &&
                 ["¿Quién es la de las ojeras?", "LA DE LAS OJERAS 😍", "¿la chica de detrás?", "queremos más de ella", "¿quién es? ¿QUIÉN ES?"].map((t, i) => (
-                  <g key={i} transform={`translate(0 ${-30 + i * 110})`} opacity={aparece(g, 1723 + i * 8)}>
+                  <g key={i} transform={`translate(0 ${-110 + i * 95})`} opacity={aparece(g, 1723 + i * 8)}>
                     <rect x="-330" y="-40" width="660" height="80" rx="16" fill="#fff" stroke="#c8c0d0" strokeWidth="3" />
                     <circle cx="-290" cy="0" r="24" fill={["#e8445a", "#3a8aca", "#f2c23a", "#3aaa6a", "#9a6aca"][i]} />
                     <text x="-250" y="10" fontFamily={fuenteMano} fontSize="26" fill="#1b1424">{t}</text>
@@ -290,7 +290,7 @@ export const Maquillaje: React.FC<PropsEscena> = ({ desde, dur }) => {
           <rect width="1080" height="1920" fill={MENTA} />
           <rect x="540" width="540" height="1920" fill="#2a2234" />
           <rect x="-20" y="1650" width="1120" height="300" fill="#f4e6ee" />
-          <text x="540" y="220" textAnchor="middle" fontFamily={fuenteTitulo} fontWeight="700" fontSize="56" fill="#1b1424">TUTORIAL</text>
+          <text x="270" y="220" textAnchor="middle" fontFamily={fuenteTitulo} fontWeight="700" fontSize="56" fill="#1b1424">TUTORIAL</text>
           <g transform="translate(270 1720)"><Celeste frame={frame} brillo={brillo} boca={roto ? "o" : "sonrisa"} brazos={brillo && !visitas ? "papel" : "abajo"} /></g>
           <g transform="translate(810 1720)">
             <EddaCuerpo id="edMq20" brazos={ojeras > 0 && ojeras < 1 ? "alfiler" : "juntas"} cierre={0.5} mx={-20} />
@@ -322,13 +322,13 @@ export const Baile: React.FC<PropsEscena> = ({ desde, dur }) => {
   return (
     <AbsoluteFill>
       <Lienzo id="baile20">
-        <g transform={camara(frame, [[0, 540, 1050, 1.02], [240, 540, 1050, 1.06], [250, 760, 900, 1.6], [dur, 760, 900, 1.65]])}>
+        <g transform={camara(frame, [[0, 540, 1050, 1.02], [240, 540, 1050, 1.06], [250, 780, 1050, 1.7], [dur, 780, 1050, 1.75]])}>
           <rect width="1080" height="1920" fill={MENTA} />
           <rect x="-20" y="1650" width="1120" height="300" fill="#f4e6ee" />
           <g transform="translate(760 1600) scale(0.85)">
             <EddaCuerpo id="edBa20" brazos="juntas" cierre={g >= 2525 ? 0.15 : 0.45} mx={0} />
           </g>
-          <g transform={`translate(${330 + (baila ? Math.sin(frame * 0.3) * 80 : 0)} ${1720 - (baila ? Math.abs(Math.sin(frame * 0.6)) * 40 : 0)}) rotate(${baila ? Math.sin(frame * 0.3) * 12 : 0})`}>
+          <g transform={`translate(${260 + (baila ? Math.sin(frame * 0.3) * 80 : 0)} ${1720 - (baila ? Math.abs(Math.sin(frame * 0.6)) * 40 : 0)}) rotate(${baila ? Math.sin(frame * 0.3) * 12 : 0})`}>
             <Celeste frame={frame} brazos={baila ? "arriba" : "abajo"} />
           </g>
           {[0, 1, 2].map((i) => <text key={i} x={200 + i * 120} y={700 - ((frame * 3 + i * 40) % 160)} fontSize="50" fill="#e8447a">♪</text>)}
@@ -436,7 +436,7 @@ export const Marca: React.FC<PropsEscena> = ({ desde, dur }) => {
           {cartel > 0 && (
             <g transform={`translate(540 560) rotate(-3) scale(${cartel})`}>
               <rect x="-320" y="-80" width="640" height="160" fill={PASTEL} stroke="#000" strokeWidth="6" />
-              <text y="24" textAnchor="middle" fontFamily={fuenteTitulo} fontWeight="700" fontSize="70" fill="#fff" stroke="#e8447a" strokeWidth="2">INFLUENCER</text>
+              <text y="24" textAnchor="middle" fontFamily={fuenteTitulo} fontWeight="700" fontSize="70" fill="#c8245a">INFLUENCER</text>
               {tacha > 0 && <path d={`M-300,40 L${-300 + tacha * 600},-40`} stroke="#1b1424" strokeWidth="16" strokeLinecap="round" />}
             </g>
           )}
@@ -477,7 +477,7 @@ export const LunesFiel: React.FC<PropsEscena> = ({ desde, dur }) => {
               <text y="14" textAnchor="middle" fontFamily={fuenteTitulo} fontWeight="700" fontSize="44" fill="#c9b04a">3 años</text>
             </g>
           )}
-          {fiel > 0 && <text x="540" y="1300" textAnchor="middle" fontFamily={fuenteTitulo} fontWeight="700" fontSize="56" fill="#e9e4d4" opacity={fiel}>fidelidad</text>}
+          {fiel > 0 && <path transform={`translate(540 1300) scale(${3 * fiel})`} d="M0,14 C-26,-6 -16,-26 0,-12 C16,-26 26,-6 0,14 Z" fill="#7a3a9a" opacity={fiel} />}
         </g>
       </Lienzo>
       <Fundir dur={dur} />
