@@ -19,6 +19,11 @@ import { Ballet, DURACION_BALLET } from "./ballet/Ballet";
 import { DURACION_NOTAS, Notas } from "./notas/Notas";
 import { DURACION_PELUQUERIA, Peluqueria } from "./peluqueria/Peluqueria";
 import { Concierto, DURACION_CONCIERTO } from "./concierto/Concierto";
+import { Canguro, DURACION_CANGURO } from "./canguro/Canguro";
+import { DURACION_FERIA, Feria } from "./feria/Feria";
+import { Comida, DURACION_COMIDA } from "./comida/Comida";
+import { DURACION_TALENTOS, Talentos } from "./talentos/Talentos";
+import { DURACION_INFLUENCER, Influencer } from "./influencer/Influencer";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -158,6 +163,51 @@ export const RemotionRoot: React.FC = () => {
         id="Concierto"
         component={Concierto}
         durationInFrames={DURACION_CONCIERTO}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="Canguro"
+        component={Canguro}
+        durationInFrames={DURACION_CANGURO}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="Feria"
+        component={Feria}
+        durationInFrames={DURACION_FERIA}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="Comida"
+        component={Comida}
+        durationInFrames={DURACION_COMIDA}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="Talentos"
+        component={Talentos}
+        durationInFrames={DURACION_TALENTOS}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="Influencer"
+        component={Influencer}
+        durationInFrames={DURACION_INFLUENCER}
         fps={FPS}
         width={1080}
         height={1920}
