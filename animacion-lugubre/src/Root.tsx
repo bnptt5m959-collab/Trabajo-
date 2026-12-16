@@ -26,6 +26,7 @@ import { DURACION_TALENTOS, Talentos } from "./talentos/Talentos";
 import { DURACION_INFLUENCER, Influencer } from "./influencer/Influencer";
 import { DURACION_CONDUCIR, Conducir } from "./conducir/Conducir";
 import { DURACION_ZOO, Zoo } from "./zoo/Zoo";
+import { DURACION_INGLESA, Inglesa } from "./inglesa/Inglesa";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -228,6 +229,15 @@ export const RemotionRoot: React.FC = () => {
         id="Zoo"
         component={Zoo}
         durationInFrames={DURACION_ZOO}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="Inglesa"
+        component={Inglesa}
+        durationInFrames={DURACION_INGLESA}
         fps={FPS}
         width={1080}
         height={1920}
