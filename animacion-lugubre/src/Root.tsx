@@ -24,6 +24,7 @@ import { DURACION_FERIA, Feria } from "./feria/Feria";
 import { Comida, DURACION_COMIDA } from "./comida/Comida";
 import { DURACION_TALENTOS, Talentos } from "./talentos/Talentos";
 import { DURACION_INFLUENCER, Influencer } from "./influencer/Influencer";
+import { DURACION_CONDUCIR, Conducir } from "./conducir/Conducir";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -208,6 +209,15 @@ export const RemotionRoot: React.FC = () => {
         id="Influencer"
         component={Influencer}
         durationInFrames={DURACION_INFLUENCER}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="Conducir"
+        component={Conducir}
+        durationInFrames={DURACION_CONDUCIR}
         fps={FPS}
         width={1080}
         height={1920}
