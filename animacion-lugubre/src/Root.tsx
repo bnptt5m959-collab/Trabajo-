@@ -28,6 +28,7 @@ import { DURACION_CONDUCIR, Conducir } from "./conducir/Conducir";
 import { DURACION_ZOO, Zoo } from "./zoo/Zoo";
 import { DURACION_INGLESA, Inglesa } from "./inglesa/Inglesa";
 import { DURACION_MUSICA, Musica } from "./musica/Musica";
+import { DURACION_PUERTAS, Puertas } from "./puertas/Puertas";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -248,6 +249,15 @@ export const RemotionRoot: React.FC = () => {
         id="Musica"
         component={Musica}
         durationInFrames={DURACION_MUSICA}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="Puertas"
+        component={Puertas}
+        durationInFrames={DURACION_PUERTAS}
         fps={FPS}
         width={1080}
         height={1920}
