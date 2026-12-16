@@ -30,6 +30,7 @@ import { DURACION_INGLESA, Inglesa } from "./inglesa/Inglesa";
 import { DURACION_MUSICA, Musica } from "./musica/Musica";
 import { DURACION_PUERTAS, Puertas } from "./puertas/Puertas";
 import { DURACION_NAVIDAD, Navidad } from "./navidad/Navidad";
+import { DURACION_INTERNET, Internet } from "./internet/Internet";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -268,6 +269,15 @@ export const RemotionRoot: React.FC = () => {
         id="Navidad"
         component={Navidad}
         durationInFrames={DURACION_NAVIDAD}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="Internet"
+        component={Internet}
+        durationInFrames={DURACION_INTERNET}
         fps={FPS}
         width={1080}
         height={1920}
