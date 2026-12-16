@@ -25,6 +25,7 @@ import { Comida, DURACION_COMIDA } from "./comida/Comida";
 import { DURACION_TALENTOS, Talentos } from "./talentos/Talentos";
 import { DURACION_INFLUENCER, Influencer } from "./influencer/Influencer";
 import { DURACION_CONDUCIR, Conducir } from "./conducir/Conducir";
+import { DURACION_ZOO, Zoo } from "./zoo/Zoo";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -218,6 +219,15 @@ export const RemotionRoot: React.FC = () => {
         id="Conducir"
         component={Conducir}
         durationInFrames={DURACION_CONDUCIR}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="Zoo"
+        component={Zoo}
+        durationInFrames={DURACION_ZOO}
         fps={FPS}
         width={1080}
         height={1920}
