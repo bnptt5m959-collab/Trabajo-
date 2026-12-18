@@ -33,6 +33,7 @@ import { DURACION_NAVIDAD, Navidad } from "./navidad/Navidad";
 import { DURACION_INTERNET, Internet } from "./internet/Internet";
 import { DURACION_GATO, Gato } from "./gato/Gato";
 import { Cancion, DURACION_CANCION } from "./cancion/Cancion";
+import { DURACION_PROPOSITOS, Propositos } from "./propositos/Propositos";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -302,6 +303,15 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
         defaultProps={{ musica: true }}
+      />
+      <Composition
+        id="Propositos"
+        component={Propositos}
+        durationInFrames={DURACION_PROPOSITOS}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
       />
     </>
   );
