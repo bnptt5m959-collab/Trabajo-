@@ -5,9 +5,9 @@ import { GranoYViñeta } from "../comun";
 import { Subtitulos } from "../lunes/Subtitulos";
 import { PropsEscena } from "../lunes/escenas";
 import { VozContexto } from "../lunes/personajes";
-import BOCA30 from "../boca30.json";
-import PALABRAS30 from "../palabras30.json";
-import { Acompana, Cierre, Decimos, Familia, Genio, IdA, Igual, LunesTocado, Menor, Serio, Trece } from "./escenas30";
+import BOCA30 from "../boca-loteria.json";
+import PALABRAS30 from "../palabras-loteria.json";
+import { Acompana, Cierre, Decimos, Familia, Genio, IdA, Igual, LunesTocado, Menor, Serio, Trece } from "./escenasLoteria";
 
 export const DURACION_LOTERIA = 3255;
 const FPS = 30;
@@ -71,7 +71,7 @@ export const Loteria: React.FC<{ narracion: boolean }> = ({ narracion }) => (
       ))}
       <Subtitulos palabras={PALABRAS} />
       <GranoYViñeta />
-      {narracion && <Audio src={staticFile("narracion30.mp3")} />}
+      {narracion && <Audio src={staticFile("narracion-loteria.mp3")} />}
       {[0, 19, 38, 57, 76, 95, 114].filter((s) => s * FPS < DURACION_LOTERIA).map((s) => (
         <Sequence key={`z${s}`} name="zumbido" from={s * FPS} durationInFrames={Math.min(20 * FPS, DURACION_LOTERIA - s * FPS)}>
           <Audio src={staticFile("sfx/zumbido.wav")} volume={0.2 * VOL_EFECTOS} />
