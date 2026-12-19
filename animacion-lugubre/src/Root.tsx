@@ -41,6 +41,7 @@ import { DURACION_NOCHEBUENA, Nochebuena } from "./nochebuena/Nochebuena";
 import { DURACION_REGALOS, Regalos } from "./regalos/Regalos";
 import { DURACION_CARTAREYES, CartaReyes } from "./reyes/CartaReyes";
 import { DURACION_PARIS, Paris } from "./paris/Paris";
+import { DURACION_FOTOMAMA, FotoMama } from "./foto/FotoMama";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -378,6 +379,15 @@ export const RemotionRoot: React.FC = () => {
         id="Paris"
         component={Paris}
         durationInFrames={DURACION_PARIS}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="FotoMama"
+        component={FotoMama}
+        durationInFrames={DURACION_FOTOMAMA}
         fps={FPS}
         width={1080}
         height={1920}
