@@ -37,6 +37,7 @@ import { DURACION_PROPOSITOS, Propositos } from "./propositos/Propositos";
 import { DURACION_LOTERIA, Loteria } from "./loteria/Loteria";
 import { DURACION_AMIGOINVISIBLE, AmigoInvisible } from "./amigo/AmigoInvisible";
 import { DURACION_BELEN, Belen } from "./belen/Belen";
+import { DURACION_NOCHEBUENA, Nochebuena } from "./nochebuena/Nochebuena";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -338,6 +339,15 @@ export const RemotionRoot: React.FC = () => {
         id="Belen"
         component={Belen}
         durationInFrames={DURACION_BELEN}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="Nochebuena"
+        component={Nochebuena}
+        durationInFrames={DURACION_NOCHEBUENA}
         fps={FPS}
         width={1080}
         height={1920}
