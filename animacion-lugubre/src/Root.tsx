@@ -34,6 +34,7 @@ import { DURACION_INTERNET, Internet } from "./internet/Internet";
 import { DURACION_GATO, Gato } from "./gato/Gato";
 import { Cancion, DURACION_CANCION } from "./cancion/Cancion";
 import { DURACION_PROPOSITOS, Propositos } from "./propositos/Propositos";
+import { DURACION_LOTERIA, Loteria } from "./loteria/Loteria";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -308,6 +309,15 @@ export const RemotionRoot: React.FC = () => {
         id="Propositos"
         component={Propositos}
         durationInFrames={DURACION_PROPOSITOS}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="Loteria"
+        component={Loteria}
+        durationInFrames={DURACION_LOTERIA}
         fps={FPS}
         width={1080}
         height={1920}
