@@ -43,6 +43,7 @@ import { DURACION_CARTAREYES, CartaReyes } from "./reyes/CartaReyes";
 import { DURACION_PARIS, Paris } from "./paris/Paris";
 import { DURACION_FOTOMAMA, FotoMama } from "./foto/FotoMama";
 import { DURACION_ACTUACION, Actuacion } from "./actuacion/Actuacion";
+import { DURACION_DENTISTA, Dentista } from "./dentista/Dentista";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -398,6 +399,15 @@ export const RemotionRoot: React.FC = () => {
         id="Actuacion"
         component={Actuacion}
         durationInFrames={DURACION_ACTUACION}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="Dentista"
+        component={Dentista}
+        durationInFrames={DURACION_DENTISTA}
         fps={FPS}
         width={1080}
         height={1920}
