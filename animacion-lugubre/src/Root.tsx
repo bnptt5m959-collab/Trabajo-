@@ -40,6 +40,7 @@ import { DURACION_BELEN, Belen } from "./belen/Belen";
 import { DURACION_NOCHEBUENA, Nochebuena } from "./nochebuena/Nochebuena";
 import { DURACION_REGALOS, Regalos } from "./regalos/Regalos";
 import { DURACION_CARTAREYES, CartaReyes } from "./reyes/CartaReyes";
+import { DURACION_PARIS, Paris } from "./paris/Paris";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -368,6 +369,15 @@ export const RemotionRoot: React.FC = () => {
         id="CartaReyes"
         component={CartaReyes}
         durationInFrames={DURACION_CARTAREYES}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="Paris"
+        component={Paris}
+        durationInFrames={DURACION_PARIS}
         fps={FPS}
         width={1080}
         height={1920}
