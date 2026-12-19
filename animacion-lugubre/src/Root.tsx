@@ -44,6 +44,7 @@ import { DURACION_PARIS, Paris } from "./paris/Paris";
 import { DURACION_FOTOMAMA, FotoMama } from "./foto/FotoMama";
 import { DURACION_ACTUACION, Actuacion } from "./actuacion/Actuacion";
 import { DURACION_DENTISTA, Dentista } from "./dentista/Dentista";
+import { DURACION_NIEVE, Nieve } from "./nieve/Nieve";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -408,6 +409,15 @@ export const RemotionRoot: React.FC = () => {
         id="Dentista"
         component={Dentista}
         durationInFrames={DURACION_DENTISTA}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="Nieve"
+        component={Nieve}
+        durationInFrames={DURACION_NIEVE}
         fps={FPS}
         width={1080}
         height={1920}
