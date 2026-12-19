@@ -46,6 +46,7 @@ import { DURACION_ACTUACION, Actuacion } from "./actuacion/Actuacion";
 import { DURACION_DENTISTA, Dentista } from "./dentista/Dentista";
 import { DURACION_NIEVE, Nieve } from "./nieve/Nieve";
 import { DURACION_MIMOVIL, MiMovil } from "./movil/MiMovil";
+import { DURACION_CUIDOBARON, CuidoBaron } from "./baron/CuidoBaron";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -428,6 +429,15 @@ export const RemotionRoot: React.FC = () => {
         id="MiMovil"
         component={MiMovil}
         durationInFrames={DURACION_MIMOVIL}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="CuidoBaron"
+        component={CuidoBaron}
+        durationInFrames={DURACION_CUIDOBARON}
         fps={FPS}
         width={1080}
         height={1920}
