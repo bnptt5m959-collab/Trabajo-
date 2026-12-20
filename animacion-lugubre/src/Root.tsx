@@ -1,3 +1,4 @@
+import { Portada } from "./Portadas";
 import { Composition, Still } from "remotion";
 import { Perfil } from "./Perfil";
 import { Respuesta } from "./Respuesta";
@@ -56,6 +57,7 @@ export const RemotionRoot: React.FC = () => {
       <Still id="Respuesta" component={Respuesta} width={1080} height={1920} />
       <Still id="Banner" component={Banner} width={2560} height={1440} />
       <Still id="BannerTikTok" component={BannerTikTok} width={3240} height={1920} />
+      <Composition id="Portada" component={Portada} durationInFrames={5000} fps={30} width={1080} height={1920} defaultProps={{ ep: "41" }} />
       <Composition
         id="Lunes"
         component={Lunes}
