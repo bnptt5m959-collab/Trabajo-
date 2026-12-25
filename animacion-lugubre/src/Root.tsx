@@ -50,6 +50,7 @@ import { DURACION_MIMOVIL, MiMovil } from "./movil/MiMovil";
 import { DURACION_CUIDOBARON, CuidoBaron } from "./baron/CuidoBaron";
 import { DURACION_MAMAFERMIN, MamaFermin } from "./conocieron/MamaFermin";
 import { DURACION_DIACOLE, DiaCole } from "./cole/DiaCole";
+import { DURACION_LIMPIEZACUARTO, LimpiezaCuarto } from "./limpieza/LimpiezaCuarto";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -460,6 +461,15 @@ export const RemotionRoot: React.FC = () => {
         id="DiaCole"
         component={DiaCole}
         durationInFrames={DURACION_DIACOLE}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="LimpiezaCuarto"
+        component={LimpiezaCuarto}
+        durationInFrames={DURACION_LIMPIEZACUARTO}
         fps={FPS}
         width={1080}
         height={1920}
