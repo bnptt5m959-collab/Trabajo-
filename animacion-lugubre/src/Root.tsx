@@ -51,6 +51,7 @@ import { DURACION_CUIDOBARON, CuidoBaron } from "./baron/CuidoBaron";
 import { DURACION_MAMAFERMIN, MamaFermin } from "./conocieron/MamaFermin";
 import { DURACION_DIACOLE, DiaCole } from "./cole/DiaCole";
 import { DURACION_LIMPIEZACUARTO, LimpiezaCuarto } from "./limpieza/LimpiezaCuarto";
+import { DURACION_EXCURSIONMUSEO, ExcursionMuseo } from "./museo/ExcursionMuseo";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -470,6 +471,15 @@ export const RemotionRoot: React.FC = () => {
         id="LimpiezaCuarto"
         component={LimpiezaCuarto}
         durationInFrames={DURACION_LIMPIEZACUARTO}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="ExcursionMuseo"
+        component={ExcursionMuseo}
+        durationInFrames={DURACION_EXCURSIONMUSEO}
         fps={FPS}
         width={1080}
         height={1920}
