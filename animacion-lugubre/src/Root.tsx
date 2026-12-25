@@ -52,6 +52,7 @@ import { DURACION_MAMAFERMIN, MamaFermin } from "./conocieron/MamaFermin";
 import { DURACION_DIACOLE, DiaCole } from "./cole/DiaCole";
 import { DURACION_LIMPIEZACUARTO, LimpiezaCuarto } from "./limpieza/LimpiezaCuarto";
 import { DURACION_EXCURSIONMUSEO, ExcursionMuseo } from "./museo/ExcursionMuseo";
+import { DURACION_EXAMENSORPRESA, ExamenSorpresa } from "./examen/ExamenSorpresa";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -480,6 +481,15 @@ export const RemotionRoot: React.FC = () => {
         id="ExcursionMuseo"
         component={ExcursionMuseo}
         durationInFrames={DURACION_EXCURSIONMUSEO}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="ExamenSorpresa"
+        component={ExamenSorpresa}
+        durationInFrames={DURACION_EXAMENSORPRESA}
         fps={FPS}
         width={1080}
         height={1920}
