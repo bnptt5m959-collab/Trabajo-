@@ -57,6 +57,7 @@ import { DURACION_RESUMEN2026, Resumen2026 } from "./resumen/Resumen2026";
 import { DURACION_NOCHEVIEJAREAL, NocheviejaReal } from "./nochevieja/NocheviejaReal";
 import { DURACION_GRWMFUNERAL, GrwmFuneral } from "./grwm/GrwmFuneral";
 import { DURACION_CALIFICOCOSAS, CalificoCosas } from "./califico/CalificoCosas";
+import { DURACION_GENTENORMAL, GenteNormal } from "./gente/GenteNormal";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -530,6 +531,15 @@ export const RemotionRoot: React.FC = () => {
         id="CalificoCosas"
         component={CalificoCosas}
         durationInFrames={DURACION_CALIFICOCOSAS}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="GenteNormal"
+        component={GenteNormal}
+        durationInFrames={DURACION_GENTENORMAL}
         fps={FPS}
         width={1080}
         height={1920}
