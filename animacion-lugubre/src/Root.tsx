@@ -53,6 +53,7 @@ import { DURACION_DIACOLE, DiaCole } from "./cole/DiaCole";
 import { DURACION_LIMPIEZACUARTO, LimpiezaCuarto } from "./limpieza/LimpiezaCuarto";
 import { DURACION_EXCURSIONMUSEO, ExcursionMuseo } from "./museo/ExcursionMuseo";
 import { DURACION_EXAMENSORPRESA, ExamenSorpresa } from "./examen/ExamenSorpresa";
+import { DURACION_RESUMEN2026, Resumen2026 } from "./resumen/Resumen2026";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -490,6 +491,15 @@ export const RemotionRoot: React.FC = () => {
         id="ExamenSorpresa"
         component={ExamenSorpresa}
         durationInFrames={DURACION_EXAMENSORPRESA}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="Resumen2026"
+        component={Resumen2026}
+        durationInFrames={DURACION_RESUMEN2026}
         fps={FPS}
         width={1080}
         height={1920}
