@@ -60,6 +60,7 @@ import { DURACION_CALIFICOCOSAS, CalificoCosas } from "./califico/CalificoCosas"
 import { DURACION_GENTENORMAL, GenteNormal } from "./gente/GenteNormal";
 import { DURACION_MISREDFLAGS, MisRedFlags } from "./redflags/MisRedFlags";
 import { DURACION_PREGUNTASNADIE, PreguntasNadie } from "./preguntas/PreguntasNadie";
+import { DURACION_VIAJELONDRES, ViajeLondres } from "./londres/ViajeLondres";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -560,6 +561,15 @@ export const RemotionRoot: React.FC = () => {
         id="PreguntasNadie"
         component={PreguntasNadie}
         durationInFrames={DURACION_PREGUNTASNADIE}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="ViajeLondres"
+        component={ViajeLondres}
+        durationInFrames={DURACION_VIAJELONDRES}
         fps={FPS}
         width={1080}
         height={1920}
