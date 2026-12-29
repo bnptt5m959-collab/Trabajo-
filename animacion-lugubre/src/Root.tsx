@@ -59,6 +59,7 @@ import { DURACION_GRWMFUNERAL, GrwmFuneral } from "./grwm/GrwmFuneral";
 import { DURACION_CALIFICOCOSAS, CalificoCosas } from "./califico/CalificoCosas";
 import { DURACION_GENTENORMAL, GenteNormal } from "./gente/GenteNormal";
 import { DURACION_MISREDFLAGS, MisRedFlags } from "./redflags/MisRedFlags";
+import { DURACION_PREGUNTASNADIE, PreguntasNadie } from "./preguntas/PreguntasNadie";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -550,6 +551,15 @@ export const RemotionRoot: React.FC = () => {
         id="MisRedFlags"
         component={MisRedFlags}
         durationInFrames={DURACION_MISREDFLAGS}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="PreguntasNadie"
+        component={PreguntasNadie}
+        durationInFrames={DURACION_PREGUNTASNADIE}
         fps={FPS}
         width={1080}
         height={1920}
