@@ -61,11 +61,13 @@ import { DURACION_GENTENORMAL, GenteNormal } from "./gente/GenteNormal";
 import { DURACION_MISREDFLAGS, MisRedFlags } from "./redflags/MisRedFlags";
 import { DURACION_PREGUNTASNADIE, PreguntasNadie } from "./preguntas/PreguntasNadie";
 import { DURACION_VIAJELONDRES, ViajeLondres } from "./londres/ViajeLondres";
+import { EddaFoto, PropsFoto } from "./fotos/EddaFoto";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
       <MyComposition />
+      <Still id="EddaFoto" component={EddaFoto} width={1080} height={1920} defaultProps={{ foto: "niebla.jpg", x: 540, y: 1800, s: 1 } as PropsFoto} />
       <Still id="Perfil" component={Perfil} width={1080} height={1080} />
       <Still id="Respuesta" component={Respuesta} width={1080} height={1920} />
       <Still id="Banner" component={Banner} width={2560} height={1440} />
