@@ -58,6 +58,7 @@ import { DURACION_NOCHEVIEJAREAL, NocheviejaReal } from "./nochevieja/Nochevieja
 import { DURACION_GRWMFUNERAL, GrwmFuneral } from "./grwm/GrwmFuneral";
 import { DURACION_CALIFICOCOSAS, CalificoCosas } from "./califico/CalificoCosas";
 import { DURACION_GENTENORMAL, GenteNormal } from "./gente/GenteNormal";
+import { DURACION_MISREDFLAGS, MisRedFlags } from "./redflags/MisRedFlags";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -540,6 +541,15 @@ export const RemotionRoot: React.FC = () => {
         id="GenteNormal"
         component={GenteNormal}
         durationInFrames={DURACION_GENTENORMAL}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="MisRedFlags"
+        component={MisRedFlags}
+        durationInFrames={DURACION_MISREDFLAGS}
         fps={FPS}
         width={1080}
         height={1920}
