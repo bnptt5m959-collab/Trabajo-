@@ -56,6 +56,7 @@ import { DURACION_EXAMENSORPRESA, ExamenSorpresa } from "./examen/ExamenSorpresa
 import { DURACION_RESUMEN2026, Resumen2026 } from "./resumen/Resumen2026";
 import { DURACION_NOCHEVIEJAREAL, NocheviejaReal } from "./nochevieja/NocheviejaReal";
 import { DURACION_GRWMFUNERAL, GrwmFuneral } from "./grwm/GrwmFuneral";
+import { DURACION_CALIFICOCOSAS, CalificoCosas } from "./califico/CalificoCosas";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -520,6 +521,15 @@ export const RemotionRoot: React.FC = () => {
         id="GrwmFuneral"
         component={GrwmFuneral}
         durationInFrames={DURACION_GRWMFUNERAL}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="CalificoCosas"
+        component={CalificoCosas}
+        durationInFrames={DURACION_CALIFICOCOSAS}
         fps={FPS}
         width={1080}
         height={1920}
