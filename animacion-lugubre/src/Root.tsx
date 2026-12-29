@@ -54,6 +54,7 @@ import { DURACION_LIMPIEZACUARTO, LimpiezaCuarto } from "./limpieza/LimpiezaCuar
 import { DURACION_EXCURSIONMUSEO, ExcursionMuseo } from "./museo/ExcursionMuseo";
 import { DURACION_EXAMENSORPRESA, ExamenSorpresa } from "./examen/ExamenSorpresa";
 import { DURACION_RESUMEN2026, Resumen2026 } from "./resumen/Resumen2026";
+import { DURACION_NOCHEVIEJAREAL, NocheviejaReal } from "./nochevieja/NocheviejaReal";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -500,6 +501,15 @@ export const RemotionRoot: React.FC = () => {
         id="Resumen2026"
         component={Resumen2026}
         durationInFrames={DURACION_RESUMEN2026}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="NocheviejaReal"
+        component={NocheviejaReal}
+        durationInFrames={DURACION_NOCHEVIEJAREAL}
         fps={FPS}
         width={1080}
         height={1920}
