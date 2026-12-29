@@ -55,6 +55,7 @@ import { DURACION_EXCURSIONMUSEO, ExcursionMuseo } from "./museo/ExcursionMuseo"
 import { DURACION_EXAMENSORPRESA, ExamenSorpresa } from "./examen/ExamenSorpresa";
 import { DURACION_RESUMEN2026, Resumen2026 } from "./resumen/Resumen2026";
 import { DURACION_NOCHEVIEJAREAL, NocheviejaReal } from "./nochevieja/NocheviejaReal";
+import { DURACION_GRWMFUNERAL, GrwmFuneral } from "./grwm/GrwmFuneral";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -510,6 +511,15 @@ export const RemotionRoot: React.FC = () => {
         id="NocheviejaReal"
         component={NocheviejaReal}
         durationInFrames={DURACION_NOCHEVIEJAREAL}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{ narracion: true }}
+      />
+      <Composition
+        id="GrwmFuneral"
+        component={GrwmFuneral}
+        durationInFrames={DURACION_GRWMFUNERAL}
         fps={FPS}
         width={1080}
         height={1920}
