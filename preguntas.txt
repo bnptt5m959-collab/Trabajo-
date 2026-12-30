@@ -1,0 +1,1770 @@
+; BANCO DE PREGUNTAS. Puedes editar este archivo con cualquier editor de texto.
+;
+;   # Nombre del bloque
+;   @ Artículo
+;   ? Pregunta
+;   + Respuesta correcta (solo una)
+;   - Respuesta incorrecta (tres)
+;   > Explicación que se ve al responder
+;
+; Las líneas que empiezan por ";" se ignoran. El orden de las respuestas se mezcla solo.
+
+# Preámbulo y Título Preliminar
+
+@ Preámbulo
+? Según el Preámbulo, ¿qué desea establecer la Nación española?
++ La justicia, la libertad y la seguridad
+- La justicia, la igualdad y el pluralismo político
+- La paz, la libertad y la solidaridad
+- La unidad, la autonomía y la seguridad
+> El Preámbulo comienza: «La Nación española, deseando establecer la justicia, la libertad y la seguridad…». No hay que confundirlo con los valores superiores del artículo 1.1.
+
+@ Art. 1
+? ¿Cuáles son los valores superiores del ordenamiento jurídico según el artículo 1.1?
++ La libertad, la justicia, la igualdad y el pluralismo político
+- La libertad, la justicia, la seguridad y la solidaridad
+- La dignidad, la igualdad, la justicia y la paz social
+- La libertad, la igualdad, la unidad y la autonomía
+> El artículo 1.1 cita exactamente cuatro: libertad, justicia, igualdad y pluralismo político.
+
+@ Art. 1
+? ¿Cuál es la forma política del Estado español?
++ La Monarquía parlamentaria
+- La Monarquía constitucional
+- El Estado social y democrático de Derecho
+- El Estado de las Autonomías
+> Artículo 1.3. «Estado social y democrático de Derecho» es como se constituye España (1.1), no su forma política.
+
+@ Art. 1
+? ¿En quién reside la soberanía nacional?
++ En el pueblo español
+- En las Cortes Generales
+- En el Rey y las Cortes Generales
+- En las nacionalidades y regiones
+> Artículo 1.2: del pueblo español emanan los poderes del Estado.
+
+@ Art. 2
+? ¿Qué reconoce y garantiza el artículo 2 a las nacionalidades y regiones?
++ El derecho a la autonomía y la solidaridad entre todas ellas
+- El derecho a la autodeterminación y la igualdad entre todas ellas
+- El derecho a federarse y la cooperación entre todas ellas
+- El derecho a la independencia financiera y la lealtad entre todas ellas
+> El artículo 2 parte de la indisoluble unidad de la Nación española y reconoce la autonomía y la solidaridad.
+
+@ Art. 3
+? Respecto del castellano, los españoles tienen…
++ el deber de conocerlo y el derecho a usarlo
+- el derecho de conocerlo y el deber de usarlo
+- el deber de conocerlo y el deber de usarlo
+- el derecho de conocerlo y el derecho a usarlo
+> Artículo 3.1. Las demás lenguas españolas son también oficiales en sus Comunidades Autónomas, según los Estatutos.
+
+@ Art. 4
+? ¿Cómo es la franja amarilla de la bandera de España?
++ De doble anchura que cada una de las rojas
+- De igual anchura que cada una de las rojas
+- De doble anchura que las dos rojas juntas
+- De triple anchura que cada una de las rojas
+> Artículo 4.1: tres franjas horizontales, roja, amarilla y roja.
+
+@ Art. 5
+? ¿Cómo denomina la Constitución a la capital del Estado?
++ La villa de Madrid
+- La ciudad de Madrid
+- El municipio de Madrid
+- La Comunidad de Madrid
+> Artículo 5: «La capital del Estado es la villa de Madrid».
+
+@ Art. 6
+? Según el artículo 6, ¿qué expresan los partidos políticos?
++ El pluralismo político
+- La soberanía nacional
+- El interés general
+- La voluntad del Estado
+> Además, concurren a la formación y manifestación de la voluntad popular y son instrumento fundamental para la participación política.
+
+@ Art. 7
+? ¿Cómo deben ser la estructura interna y el funcionamiento de los sindicatos y las asociaciones empresariales?
++ Democráticos
+- Jerárquicos
+- Transparentes
+- Paritarios
+> El artículo 7 lo exige igual que el artículo 6 para los partidos políticos.
+
+@ Art. 8
+? ¿Quiénes constituyen las Fuerzas Armadas según el artículo 8?
++ El Ejército de Tierra, la Armada y el Ejército del Aire
+- El Ejército de Tierra, la Armada y la Guardia Civil
+- El Ejército de Tierra, el Ejército del Aire y la Policía Nacional
+- Los tres Ejércitos y las Fuerzas y Cuerpos de Seguridad
+> Su misión es garantizar la soberanía e independencia de España, defender su integridad territorial y el ordenamiento constitucional.
+
+@ Art. 9
+? ¿Cuál de estos principios garantiza expresamente el artículo 9.3?
++ La interdicción de la arbitrariedad de los poderes públicos
+- La unidad de actuación y dependencia jerárquica
+- La estabilidad presupuestaria de las Administraciones
+- La eficacia y descentralización de la Administración
+> El 9.3 incluye también legalidad, jerarquía normativa, publicidad de las normas, irretroactividad, seguridad jurídica y responsabilidad.
+
+@ Art. 9
+? ¿A quién corresponde promover las condiciones para que la libertad y la igualdad sean reales y efectivas?
++ A los poderes públicos
+- A los partidos políticos
+- Al Defensor del Pueblo
+- A los ciudadanos
+> Artículo 9.2, conocido como cláusula de igualdad material.
+
+# Título I · Derechos y deberes fundamentales
+
+@ Art. 10
+? ¿Conforme a qué texto se interpretan las normas sobre derechos fundamentales, según el artículo 10.2?
++ La Declaración Universal de Derechos Humanos
+- La Carta Social Europea
+- La Carta de las Naciones Unidas
+- El Tratado de la Unión Europea
+> También conforme a los tratados y acuerdos internacionales sobre las mismas materias ratificados por España.
+
+@ Art. 11
+? ¿Quién no puede ser privado nunca de su nacionalidad española?
++ Ningún español de origen
+- Ningún español mayor de edad
+- Ningún español residente en España
+- Ningún español nacionalizado
+> Artículo 11.2: «Ningún español de origen podrá ser privado de su nacionalidad».
+
+@ Art. 12
+? ¿A qué edad son mayores de edad los españoles?
++ A los 18 años
+- A los 16 años
+- A los 20 años
+- A los 21 años
+> Artículo 12. La disposición adicional segunda deja a salvo los derechos forales en el Derecho privado.
+
+@ Art. 13
+? ¿En qué elecciones puede reconocerse a los extranjeros el sufragio activo y pasivo, según el artículo 13.2?
++ En las elecciones municipales
+- En las elecciones autonómicas
+- En las elecciones generales
+- En las elecciones al Senado
+> Atendiendo a criterios de reciprocidad y por tratado o ley. La mención al sufragio pasivo se añadió en la reforma de 1992, la primera de la Constitución.
+
+@ Art. 13
+? ¿Qué delitos quedan excluidos de la extradición?
++ Los delitos políticos, sin considerar como tales los actos de terrorismo
+- Los delitos políticos, incluidos los actos de terrorismo
+- Los delitos económicos cometidos fuera de España
+- Los delitos militares cometidos en tiempo de paz
+> Artículo 13.3.
+
+@ Art. 14
+? ¿Cuál de estas causas de discriminación aparece mencionada expresamente en el artículo 14?
++ El nacimiento
+- La edad
+- La lengua
+- La orientación sexual
+> El artículo 14 cita nacimiento, raza, sexo, religión y opinión, y se cierra con «cualquier otra condición o circunstancia personal o social».
+
+@ Art. 15
+? ¿Qué dice el artículo 15 sobre la pena de muerte?
++ Queda abolida, salvo lo que dispongan las leyes penales militares para tiempos de guerra
+- Queda abolida en todos los casos y sin excepción alguna en la propia Constitución
+- Queda abolida, salvo para los delitos de terrorismo con resultado de muerte
+- Queda suspendida hasta que una ley orgánica decida sobre su abolición
+> Esa es la redacción del artículo 15. La excepción carece hoy de aplicación, porque la ley suprimió la pena de muerte también para tiempo de guerra (LO 11/1995).
+
+@ Art. 16
+? ¿Qué afirma el artículo 16.3 sobre las confesiones religiosas?
++ Ninguna confesión tendrá carácter estatal
+- La confesión católica tendrá carácter estatal
+- El Estado no cooperará con ninguna confesión
+- Todas las confesiones tendrán carácter oficial
+> Los poderes públicos mantendrán relaciones de cooperación con la Iglesia Católica y las demás confesiones.
+
+@ Art. 17
+? ¿Cuál es el plazo máximo de la detención preventiva?
++ 72 horas
+- 24 horas
+- 48 horas
+- 96 horas
+> Artículo 17.2: en ese plazo el detenido debe quedar en libertad o a disposición de la autoridad judicial.
+
+@ Art. 17
+? ¿Para qué sirve el procedimiento de «habeas corpus»?
++ Para poner de inmediato a disposición judicial a toda persona detenida ilegalmente
+- Para recurrir ante el Tribunal Constitucional una sentencia condenatoria firme
+- Para solicitar asistencia letrada gratuita durante la instrucción del proceso
+- Para pedir la revisión de la duración máxima de la prisión provisional
+> Artículo 17.4.
+
+@ Art. 18
+? ¿En qué caso puede entrarse en un domicilio sin consentimiento del titular ni resolución judicial?
++ En caso de flagrante delito
+- En caso de sospecha fundada
+- Con autorización del Ministerio Fiscal
+- Con autorización del Delegado del Gobierno
+> Artículo 18.2.
+
+@ Art. 18
+? El secreto de las comunicaciones solo puede levantarse mediante…
++ resolución judicial
+- orden del Ministerio Fiscal
+- autorización del Ministro del Interior
+- acuerdo del Consejo de Ministros
+> Artículo 18.3, que cita en especial las comunicaciones postales, telegráficas y telefónicas.
+
+@ Art. 19
+? El derecho a entrar y salir libremente de España no podrá limitarse por motivos…
++ políticos o ideológicos
+- judiciales o penales
+- sanitarios o de seguridad
+- fiscales o administrativos
+> Artículo 19.
+
+@ Art. 20
+? ¿Qué se necesita para secuestrar una publicación o grabación?
++ Una resolución judicial
+- Una orden del Gobierno
+- Una petición del Ministerio Fiscal
+- Una autorización del Congreso
+> Artículo 20.5. Además, el 20.2 prohíbe todo tipo de censura previa.
+
+@ Art. 21
+? ¿Qué se exige para celebrar una manifestación en un lugar de tránsito público?
++ Comunicación previa a la autoridad
+- Autorización previa de la autoridad
+- Autorización judicial motivada
+- Informe favorable del Ayuntamiento
+> Artículo 21.2. La autoridad solo puede prohibirla por razones fundadas de alteración del orden público, con peligro para personas o bienes.
+
+@ Art. 22
+? ¿Con qué efectos deben inscribirse las asociaciones en un registro?
++ A los solos efectos de publicidad
+- Para adquirir personalidad jurídica
+- Para obtener autorización administrativa
+- A efectos exclusivamente fiscales
+> Artículo 22.3. Solo pueden disolverse o suspenderse por resolución judicial motivada.
+
+@ Art. 22
+? ¿Qué asociaciones prohíbe expresamente el artículo 22.5?
++ Las secretas y las de carácter paramilitar
+- Las secretas y las de carácter religioso
+- Las extranjeras y las de carácter militar
+- Las no inscritas y las de carácter político
+> Aparte, el 22.2 declara ilegales las que persigan fines o usen medios tipificados como delito.
+
+@ Art. 23
+? ¿En qué condiciones se accede a las funciones y cargos públicos según el artículo 23.2?
++ En condiciones de igualdad
+- En condiciones de antigüedad
+- En condiciones de reciprocidad
+- En condiciones de paridad
+> Con los requisitos que señalen las leyes. El mérito y la capacidad aparecen en el artículo 103.3.
+
+@ Art. 24
+? ¿Cuál de estos derechos reconoce el artículo 24?
++ La presunción de inocencia
+- El recurso de amparo
+- La indemnización por error judicial
+- La justicia gratuita
+> El artículo 24 regula la tutela judicial efectiva. Los otros tres están en los artículos 53, 121 y 119.
+
+@ Art. 25
+? ¿Hacia qué deben orientarse las penas privativas de libertad?
++ La reeducación y reinserción social
+- La ejemplaridad y la reparación
+- La reparación del daño causado
+- El trabajo en beneficio de la comunidad
+> Artículo 25.2. No podrán consistir en trabajos forzados.
+
+@ Art. 25
+? ¿Qué sanciones no puede imponer la Administración civil?
++ Las que impliquen privación de libertad
+- Las que impliquen una multa económica
+- Las que impliquen inhabilitación profesional
+- Las que impliquen el cierre de un local
+> Artículo 25.3: ni directa ni subsidiariamente.
+
+@ Art. 26
+? ¿Dónde se prohíben los Tribunales de Honor?
++ En la Administración civil y en las organizaciones profesionales
+- En las Fuerzas Armadas y en la Guardia Civil
+- En la Administración civil y en las Fuerzas Armadas
+- En los partidos políticos y en los sindicatos
+> Artículo 26. No hay que confundirlos con los Tribunales de excepción, prohibidos en el 117.6.
+
+@ Art. 27
+? Según el artículo 27.4, la enseñanza básica es…
++ obligatoria y gratuita
+- universal y laica
+- obligatoria y laica
+- pública y gratuita
+> Artículo 27.4. El apartado 10 reconoce además la autonomía de las Universidades.
+
+@ Art. 28
+? ¿A quién puede la ley limitar o exceptuar el derecho a sindicarse?
++ A las Fuerzas o Institutos armados y demás Cuerpos sometidos a disciplina militar
+- A todos los funcionarios públicos de la Administración General del Estado
+- A los trabajadores de los servicios esenciales de la comunidad
+- A los extranjeros que no tengan residencia legal en territorio español
+> Artículo 28.1. Para los funcionarios la ley solo regula peculiaridades. Jueces, Magistrados y Fiscales tienen su prohibición en el 127.1.
+
+@ Art. 29
+? ¿Cómo pueden ejercer el derecho de petición los miembros de las Fuerzas Armadas?
++ Solo individualmente
+- Solo colectivamente
+- Individual y colectivamente
+- No pueden ejercerlo
+> Artículo 29.2, con arreglo a su legislación específica. El resto de españoles puede ejercerlo de forma individual y colectiva, por escrito.
+
+@ Art. 30
+? Para los españoles, defender a España es…
++ un derecho y un deber
+- solo un deber
+- solo un derecho
+- una obligación moral
+> Artículo 30.1. Ese artículo prevé también la objeción de conciencia.
+
+@ Art. 31
+? ¿En qué principios se inspira el sistema tributario?
++ Igualdad y progresividad
+- Eficiencia y economía
+- Legalidad y proporcionalidad
+- Solidaridad y suficiencia
+> Artículo 31.1, sin alcance confiscatorio. Eficiencia y economía son los criterios del gasto público (31.2).
+
+@ Art. 32
+? El hombre y la mujer tienen derecho a contraer matrimonio…
++ con plena igualdad jurídica
+- con plena libertad religiosa
+- con plena autonomía patrimonial
+- con plena capacidad económica
+> Artículo 32.1.
+
+@ Art. 33
+? ¿Por qué causa puede privarse a alguien de sus bienes, según el artículo 33.3?
++ Por utilidad pública o interés social, con indemnización
+- Por utilidad pública o interés social, sin indemnización
+- Por necesidad presupuestaria del Estado, con indemnización
+- Por incumplir la función social, sin indemnización
+> Es la base constitucional de la expropiación forzosa.
+
+@ Art. 34
+? ¿Para qué fines se reconoce el derecho de fundación?
++ Fines de interés general
+- Fines de interés particular
+- Fines de carácter lucrativo
+- Fines de carácter religioso
+> Artículo 34.1.
+
+@ Art. 35
+? Según el artículo 35, los españoles tienen respecto del trabajo…
++ el deber de trabajar y el derecho al trabajo
+- únicamente el derecho al trabajo
+- únicamente el deber de trabajar
+- el derecho a un empleo público
+> Incluye libre elección de profesión, promoción y remuneración suficiente, sin discriminación por razón de sexo.
+
+@ Art. 36
+? ¿Qué regulará la ley según el artículo 36?
++ Los Colegios Profesionales y las profesiones tituladas
+- Los sindicatos y la negociación colectiva
+- Las sociedades cooperativas y mutualidades
+- Las Universidades y los títulos académicos
+> Su estructura interna y funcionamiento deberán ser democráticos.
+
+@ Art. 37
+? ¿Qué garantiza el artículo 37.1 respecto de los convenios?
++ Su fuerza vinculante
+- Su duración mínima
+- Su carácter gratuito
+- Su aprobación judicial
+> Junto con el derecho a la negociación colectiva laboral.
+
+@ Art. 38
+? ¿En qué marco se reconoce la libertad de empresa?
++ En el marco de la economía de mercado
+- En el marco de la economía planificada
+- En el marco de la economía social
+- En el marco de la Unión Europea
+> Artículo 38. Los poderes públicos protegen su ejercicio y la defensa de la productividad.
+
+@ Art. 39
+? ¿Qué posibilitará la ley según el artículo 39.2?
++ La investigación de la paternidad
+- La adopción internacional
+- La reproducción asistida
+- La mediación familiar
+> Los hijos son iguales ante la ley con independencia de su filiación.
+
+@ Art. 40
+? ¿Hacia qué debe orientarse especialmente la política de los poderes públicos según el artículo 40.1?
++ Hacia el pleno empleo
+- Hacia el equilibrio presupuestario
+- Hacia la estabilidad de los precios
+- Hacia la reducción de la deuda
+> En el marco de una política de estabilidad económica.
+
+@ Art. 41
+? ¿Para quién mantendrán los poderes públicos un régimen público de Seguridad Social?
++ Para todos los ciudadanos
+- Para todos los trabajadores
+- Para todos los contribuyentes
+- Para todos los pensionistas
+> Artículo 41, con especial mención al caso de desempleo.
+
+@ Art. 42
+? ¿Hacia qué orientará el Estado su política respecto de los trabajadores españoles en el extranjero?
++ Hacia su retorno
+- Hacia su integración
+- Hacia su formación
+- Hacia su nacionalización
+> Artículo 42, que ordena también velar por sus derechos económicos y sociales.
+
+@ Art. 43
+? ¿Qué reconoce el artículo 43?
++ El derecho a la protección de la salud
+- El derecho a la Seguridad Social
+- El derecho a la asistencia social
+- El derecho a un medio ambiente adecuado
+> También ordena fomentar la educación sanitaria, la educación física y el deporte.
+
+@ Art. 44
+? ¿Qué promoverán los poderes públicos en beneficio del interés general, según el artículo 44.2?
++ La ciencia y la investigación científica y técnica
+- El deporte y la adecuada utilización del ocio
+- La artesanía y las industrias tradicionales
+- El patrimonio histórico, cultural y artístico
+> El apartado 1 se refiere al acceso a la cultura, a la que todos tienen derecho.
+
+@ Art. 45
+? Respecto del medio ambiente adecuado, todos tienen…
++ el derecho a disfrutarlo y el deber de conservarlo
+- el deber de disfrutarlo y el derecho a conservarlo
+- únicamente el derecho a disfrutarlo
+- únicamente el deber de conservarlo
+> Artículo 45.1. Los infractores tendrán sanciones penales o administrativas y la obligación de reparar el daño.
+
+@ Art. 46
+? ¿Quién sancionará los atentados contra el patrimonio histórico, cultural y artístico?
++ La ley penal
+- La ley civil
+- La ley de presupuestos
+- Los Estatutos de Autonomía
+> Artículo 46. La protección se aplica sea cual sea el régimen jurídico y la titularidad de los bienes.
+
+@ Art. 47
+? ¿Con qué fin se regula la utilización del suelo según el artículo 47?
++ Para impedir la especulación
+- Para aumentar la recaudación
+- Para fomentar el turismo
+- Para proteger la agricultura
+> Se hace para hacer efectivo el derecho a una vivienda digna y adecuada.
+
+@ Art. 48
+? ¿De quién deben promover los poderes públicos la participación libre y eficaz, según el artículo 48?
++ De la juventud
+- De la tercera edad
+- De los consumidores
+- De los trabajadores
+> En el desarrollo político, social, económico y cultural.
+
+@ Art. 49
+? ¿Qué expresión utiliza el artículo 49 desde su reforma de 2024?
++ Personas con discapacidad
+- Disminuidos físicos, sensoriales y psíquicos
+- Personas dependientes
+- Personas con capacidades diferentes
+> La reforma de 15 de febrero de 2024, la tercera de la Constitución, sustituyó el término «disminuidos».
+
+@ Art. 49
+? ¿De quiénes se atenderán particularmente las necesidades específicas, según el artículo 49.2?
++ De las mujeres y los menores con discapacidad
+- De los mayores y los menores con discapacidad
+- De los trabajadores con discapacidad y sus familias
+- De las personas con discapacidad sin recursos
+> Último inciso del artículo 49.2.
+
+@ Art. 50
+? ¿Cómo deben ser las pensiones según el artículo 50?
++ Adecuadas y periódicamente actualizadas
+- Iguales y anualmente actualizadas
+- Suficientes y no contributivas
+- Universales y complementarias
+> Con ellas se garantiza la suficiencia económica durante la tercera edad.
+
+@ Art. 51
+? ¿A quién protege el artículo 51?
++ A los consumidores y usuarios
+- A los comerciantes y autónomos
+- A los inquilinos y propietarios
+- A los inventores y autores
+> Los poderes públicos defenderán su seguridad, su salud y sus legítimos intereses económicos.
+
+@ Art. 52
+? ¿Qué organizaciones regulará la ley según el artículo 52?
++ Las profesionales que defiendan sus propios intereses económicos
+- Las de consumidores y usuarios que presten servicios públicos
+- Las no gubernamentales que cooperen con el Estado
+- Las religiosas que mantengan centros docentes
+> Su estructura interna y funcionamiento deberán ser democráticos.
+
+@ Art. 53
+? ¿Qué derechos pueden tutelarse mediante recurso de amparo, según el artículo 53.2?
++ Los del artículo 14, los de la Sección 1.ª del Capítulo II y la objeción de conciencia
+- Todos los reconocidos en el Título I, incluidos los principios rectores del Capítulo III
+- Únicamente los de la Sección 1.ª del Capítulo II, sin ninguna extensión adicional
+- Los de las Secciones 1.ª y 2.ª del Capítulo II, además de la propiedad privada
+> Es decir, los artículos 14 a 29 y la objeción de conciencia del artículo 30.
+
+@ Art. 53
+? ¿En qué principios se basa el procedimiento de tutela ante los Tribunales ordinarios?
++ Preferencia y sumariedad
+- Publicidad y oralidad
+- Urgencia y gratuidad
+- Igualdad y contradicción
+> Artículo 53.2.
+
+@ Art. 54
+? ¿De quién es alto comisionado el Defensor del Pueblo?
++ De las Cortes Generales
+- Del Gobierno
+- Del Rey
+- Del Consejo General del Poder Judicial
+> Artículo 54. Lo designan las Cortes para defender los derechos del Título I y a ellas da cuenta.
+
+@ Art. 55
+? ¿Cuál de estos derechos puede suspenderse al declararse el estado de sitio, pero no el de excepción?
++ El derecho del detenido a ser informado y a la asistencia de abogado
+- El derecho a la inviolabilidad del domicilio
+- El derecho de reunión pacífica y sin armas
+- El derecho a la huelga de los trabajadores
+> El artículo 55.1 exceptúa el apartado 3 del artículo 17 en el estado de excepción.
+
+# Título II · La Corona
+
+@ Art. 56
+? ¿Cómo define el artículo 56 al Rey?
++ Jefe del Estado, símbolo de su unidad y permanencia
+- Jefe del Gobierno, símbolo de su unidad y continuidad
+- Jefe del Estado, titular de la soberanía nacional
+- Jefe del Estado, depositario del poder ejecutivo
+> Arbitra y modera el funcionamiento regular de las instituciones. Su persona es inviolable y no está sujeta a responsabilidad.
+
+@ Art. 57
+? En la sucesión al trono, ¿qué se prefiere dentro del mismo grado?
++ El varón a la mujer
+- La mujer al varón
+- La persona de más edad, sin distinción de sexo
+- La persona que designe el Rey
+> Artículo 57.1. En el mismo sexo se prefiere a la persona de más edad.
+
+@ Art. 57
+? ¿Cómo se resuelven las abdicaciones y renuncias?
++ Por una ley orgánica
+- Por un real decreto
+- Por una ley ordinaria
+- Por un referéndum
+> Artículo 57.5. También las dudas sobre el orden de sucesión.
+
+@ Art. 58
+? ¿Qué funciones constitucionales puede asumir la Reina consorte o el consorte de la Reina?
++ Ninguna, salvo lo dispuesto para la Regencia
+- Ninguna, en ningún caso
+- Las que le delegue el Rey o la Reina
+- Las que autoricen las Cortes Generales
+> Artículo 58.
+
+@ Art. 59
+? Si no hay nadie a quien corresponda la Regencia, ¿cuántas personas pueden componerla?
++ Una, tres o cinco
+- Una, dos o tres
+- Tres, cinco o siete
+- Exactamente tres
+> Artículo 59.3: la nombran las Cortes Generales.
+
+@ Art. 60
+? ¿Quién es, en primer lugar, tutor del Rey menor?
++ La persona nombrada en su testamento por el Rey difunto
+- El padre o la madre, mientras permanezcan viudos
+- La persona que nombren las Cortes Generales
+- El pariente mayor de edad más próximo a suceder
+> Artículo 60.1. Debe ser mayor de edad y español de nacimiento. En su defecto, el padre o la madre viudos y, después, quien nombren las Cortes.
+
+@ Art. 61
+? ¿Ante quién se proclama y presta juramento el Rey?
++ Ante las Cortes Generales
+- Ante el Gobierno
+- Ante el Tribunal Constitucional
+- Ante el Consejo de Estado
+> Artículo 61.1.
+
+@ Art. 62
+? ¿Cuál de estas funciones corresponde al Rey según el artículo 62?
++ Sancionar y promulgar las leyes
+- Aprobar los Presupuestos Generales del Estado
+- Dirigir la política interior y exterior
+- Autorizar indultos generales
+> Los indultos generales están prohibidos en el 62 i). La política interior y exterior la dirige el Gobierno (97).
+
+@ Art. 62
+? ¿A petición de quién preside el Rey las sesiones del Consejo de Ministros?
++ Del Presidente del Gobierno
+- Del Presidente del Congreso
+- De las Cortes Generales
+- Del Consejo de Estado
+> Artículo 62 g): para ser informado de los asuntos de Estado, cuando lo estime oportuno.
+
+@ Art. 63
+? ¿Qué necesita el Rey para declarar la guerra y hacer la paz?
++ Autorización previa de las Cortes Generales
+- Autorización previa del Consejo de Ministros
+- Informe previo del Consejo de Estado
+- Referéndum previo de los ciudadanos
+> Artículo 63.3.
+
+@ Art. 64
+? ¿Quién refrenda la propuesta y el nombramiento del Presidente del Gobierno?
++ El Presidente del Congreso
+- El Presidente del Senado
+- El Presidente del Gobierno en funciones
+- El Presidente del Tribunal Supremo
+> Artículo 64.1. También refrenda la disolución prevista en el artículo 99.
+
+@ Art. 65
+? ¿Cómo distribuye el Rey la cantidad que recibe para el sostenimiento de su Familia y Casa?
++ Libremente
+- Con autorización de las Cortes Generales
+- Con el refrendo del Gobierno
+- Según dictamen del Tribunal de Cuentas
+> Artículo 65.1. También nombra y releva libremente a los miembros de su Casa.
+
+# Título III · Las Cortes Generales
+
+@ Art. 66
+? ¿Cuál de estas funciones atribuye el artículo 66 a las Cortes Generales?
++ Controlar la acción del Gobierno
+- Ejercer la función ejecutiva
+- Ejercer la potestad reglamentaria
+- Nombrar a los Ministros
+> También ejercen la potestad legislativa del Estado y aprueban sus Presupuestos.
+
+@ Art. 67
+? ¿Qué acta no puede acumularse con la de Diputado al Congreso?
++ La de una Asamblea de Comunidad Autónoma
+- La de Concejal de un Ayuntamiento
+- La de Diputado provincial
+- La de Consejero de un Cabildo insular
+> Artículo 67.1. Tampoco se puede ser miembro de las dos Cámaras a la vez.
+
+@ Art. 68
+? ¿Entre qué número de Diputados debe componerse el Congreso?
++ Entre 300 y 400
+- Entre 250 y 350
+- Entre 300 y 350
+- Entre 350 y 400
+> Artículo 68.1. El número concreto, 350, lo fija la ley electoral.
+
+@ Art. 68
+? ¿Cuántos Diputados corresponden a Ceuta y a Melilla?
++ Uno a cada una
+- Dos a cada una
+- Uno para las dos
+- Tres a cada una
+> Artículo 68.2. En el Senado eligen dos cada una (69.4).
+
+@ Art. 68
+? ¿Cuándo deben celebrarse las elecciones tras terminar el mandato?
++ Entre los 30 y los 60 días
+- Entre los 15 y los 30 días
+- Entre los 25 y los 45 días
+- Entre los 60 y los 90 días
+> Artículo 68.6. El Congreso electo se convoca dentro de los 25 días siguientes a las elecciones.
+
+@ Art. 69
+? ¿Cómo define la Constitución al Senado?
++ La Cámara de representación territorial
+- La Cámara de representación popular
+- La Cámara de representación autonómica
+- La Cámara de segunda lectura
+> Artículo 69.1.
+
+@ Art. 69
+? ¿Cuántos Senadores se eligen en cada provincia, como regla general?
++ Cuatro
+- Dos
+- Tres
+- Cinco
+> Artículo 69.2. Las provincias insulares, Ceuta y Melilla tienen reglas propias.
+
+@ Art. 69
+? Desde la reforma de 2026, ¿cómo eligen Senadores Ibiza y Formentera?
++ Cada isla elige uno
+- Las dos islas eligen uno conjuntamente
+- Ibiza elige dos y Formentera uno
+- Las dos islas eligen tres conjuntamente
+> La reforma del artículo 69.3 (BOE de 20 de mayo de 2026), cuarta de la Constitución, separó Formentera de Ibiza. Se aplica desde las primeras elecciones al Senado posteriores.
+
+@ Art. 69
+? ¿Cuántos Senadores designan las Comunidades Autónomas?
++ Uno, y otro más por cada millón de habitantes
+- Dos, y otro más por cada millón de habitantes
+- Uno, y otro más por cada provincia
+- Uno por cada quinientos mil habitantes
+> Artículo 69.5. Los designa la Asamblea legislativa.
+
+@ Art. 70
+? ¿Quién NO figura entre los inelegibles e incompatibles del artículo 70.1?
++ Los miembros del Gobierno
+- El Defensor del Pueblo
+- Los miembros de las Juntas Electorales
+- Los militares profesionales en activo
+> La letra b) exceptúa expresamente a los miembros del Gobierno.
+
+@ Art. 71
+? ¿Qué tribunal es competente en las causas contra Diputados y Senadores?
++ La Sala de lo Penal del Tribunal Supremo
+- El Pleno del Tribunal Constitucional
+- La Sala de lo Penal de la Audiencia Nacional
+- El Tribunal Superior de Justicia de su Comunidad
+> Artículo 71.3. Para inculparlos o procesarlos hace falta autorización previa de su Cámara.
+
+@ Art. 72
+? ¿Quién preside las sesiones conjuntas de las Cámaras?
++ El Presidente del Congreso
+- El Presidente del Senado
+- El Rey
+- El Presidente de mayor edad
+> Artículo 72.2.
+
+@ Art. 73
+? ¿Cuáles son los períodos ordinarios de sesiones de las Cámaras?
++ De septiembre a diciembre y de febrero a junio
+- De septiembre a enero y de marzo a junio
+- De octubre a diciembre y de enero a junio
+- De enero a junio y de septiembre a noviembre
+> Artículo 73.1.
+
+@ Art. 74
+? En los asuntos del artículo 74.2, si la Comisión Mixta tampoco logra el acuerdo de ambas Cámaras, ¿quién decide?
++ El Congreso, por mayoría absoluta
+- El Senado, por mayoría absoluta
+- El Congreso, por mayoría simple
+- El Gobierno, por real decreto
+> Artículo 74.2.
+
+@ Art. 75
+? ¿Cuál de estas materias NO puede delegarse en las Comisiones Legislativas Permanentes?
++ Los Presupuestos Generales del Estado
+- Las leyes sobre educación física y deporte
+- Las leyes ordinarias sobre comercio interior
+- Las leyes sobre consumidores y usuarios
+> El artículo 75.3 excluye la reforma constitucional, las cuestiones internacionales, las leyes orgánicas y de bases y los Presupuestos.
+
+@ Art. 76
+? ¿Qué valor tienen para los Tribunales las conclusiones de una Comisión de investigación?
++ No son vinculantes
+- Son vinculantes
+- Son vinculantes si se aprueban por mayoría absoluta
+- Tienen valor de cosa juzgada
+> Artículo 76.1. En cambio, comparecer ante las Cámaras sí es obligatorio (76.2).
+
+@ Art. 77
+? ¿Cómo deben presentarse las peticiones a las Cámaras?
++ Siempre por escrito
+- Siempre en persona
+- Por escrito o mediante manifestación
+- Siempre a través de un Diputado
+> Artículo 77.1, que prohíbe la presentación directa por manifestaciones ciudadanas.
+
+@ Art. 78
+? ¿Cuál es el número mínimo de miembros de la Diputación Permanente?
++ 21
+- 11
+- 15
+- 25
+> Artículo 78.1. Hay una en cada Cámara y la preside el Presidente de la Cámara.
+
+@ Art. 79
+? ¿Cómo es el voto de Senadores y Diputados?
++ Personal e indelegable
+- Personal y delegable
+- Secreto e indelegable
+- Público y delegable
+> Artículo 79.3.
+
+@ Art. 80
+? Como regla general, las sesiones plenarias de las Cámaras son…
++ públicas
+- secretas
+- conjuntas
+- extraordinarias
+> Artículo 80, salvo acuerdo en contrario por mayoría absoluta o con arreglo al Reglamento.
+
+@ Art. 81
+? ¿Qué mayoría exige aprobar, modificar o derogar una ley orgánica?
++ Mayoría absoluta del Congreso, en votación final sobre el conjunto
+- Mayoría absoluta del Congreso y del Senado, en votación conjunta
+- Mayoría de tres quintos del Congreso, en votación final sobre el conjunto
+- Mayoría simple del Congreso, en votación de cada artículo
+> Artículo 81.2.
+
+@ Art. 81
+? ¿Qué materia debe regularse por ley orgánica?
++ El régimen electoral general
+- Los Presupuestos Generales del Estado
+- El régimen de los Colegios Profesionales
+- El estatuto de los trabajadores
+> El artículo 81.1 incluye también los derechos fundamentales y libertades públicas y los Estatutos de Autonomía.
+
+@ Art. 82
+? ¿Qué instrumento se usa para delegar en el Gobierno la refundición de varios textos legales?
++ Una ley ordinaria
+- Una ley de bases
+- Una ley orgánica
+- Un decreto-ley
+> Artículo 82.2. La ley de bases se reserva para la formación de textos articulados.
+
+@ Art. 83
+? ¿Qué no pueden hacer en ningún caso las leyes de bases?
++ Facultar para dictar normas con carácter retroactivo
+- Fijar los principios y criterios de la delegación
+- Establecer un plazo para ejercer la delegación
+- Establecer fórmulas adicionales de control
+> Artículo 83. Tampoco pueden autorizar la modificación de la propia ley de bases.
+
+@ Art. 84
+? ¿Qué puede hacer el Gobierno ante una enmienda contraria a una delegación legislativa en vigor?
++ Oponerse a su tramitación
+- Vetarla ante el Senado
+- Recurrirla ante el Tribunal Supremo
+- Disolver la Cámara
+> Artículo 84. En ese caso puede presentarse una proposición de ley para derogar la ley de delegación.
+
+@ Art. 85
+? ¿Cómo se llaman las disposiciones del Gobierno que contienen legislación delegada?
++ Decretos Legislativos
+- Decretos-leyes
+- Leyes de bases
+- Reales Decretos
+> Artículo 85. Los Decretos-leyes son los del artículo 86, por extraordinaria y urgente necesidad.
+
+@ Art. 86
+? ¿En qué plazo debe el Congreso convalidar o derogar un Decreto-ley?
++ 30 días desde su promulgación
+- 15 días desde su promulgación
+- 60 días desde su promulgación
+- 90 días desde su promulgación
+> Artículo 86.2.
+
+@ Art. 86
+? ¿Qué NO puede afectar un Decreto-ley?
++ Los derechos, deberes y libertades del Título I
+- La legislación sobre comercio interior
+- La regulación de los transportes terrestres
+- La organización de los puertos deportivos
+> El 86.1 excluye también las instituciones básicas del Estado, el régimen de las Comunidades Autónomas y el Derecho electoral general.
+
+@ Art. 87
+? ¿Cuántas firmas acreditadas exige, como mínimo, la iniciativa legislativa popular?
++ 500.000
+- 100.000
+- 250.000
+- 1.000.000
+> Artículo 87.3. No cabe en materias propias de ley orgánica, tributarias, internacionales ni sobre la prerrogativa de gracia.
+
+@ Art. 88
+? ¿Dónde se aprueban los proyectos de ley antes de enviarse al Congreso?
++ En el Consejo de Ministros
+- En el Consejo de Estado
+- En la Mesa del Congreso
+- En la Diputación Permanente
+> Artículo 88. Van acompañados de una exposición de motivos y de los antecedentes necesarios.
+
+@ Art. 89
+? ¿Qué tiene prioridad en la tramitación parlamentaria?
++ Los proyectos de ley
+- Las proposiciones de ley
+- Las iniciativas populares
+- Las proposiciones del Senado
+> Artículo 89.1, aunque esa prioridad no puede impedir la iniciativa legislativa del artículo 87.
+
+@ Art. 90
+? ¿De qué plazo ordinario dispone el Senado para vetar o enmendar un proyecto de ley?
++ Dos meses
+- Un mes
+- Tres meses
+- Veinte días naturales
+> Artículo 90.2. Se reduce a veinte días naturales en los proyectos declarados urgentes (90.3).
+
+@ Art. 90
+? ¿Con qué mayoría debe aprobar el Senado su veto?
++ Mayoría absoluta
+- Mayoría simple
+- Mayoría de tres quintos
+- Mayoría de dos tercios
+> Artículo 90.2. El Congreso puede levantarlo por mayoría absoluta o, pasados dos meses, por mayoría simple.
+
+@ Art. 91
+? ¿En qué plazo sanciona el Rey las leyes aprobadas por las Cortes?
++ 15 días
+- 10 días
+- 20 días
+- 30 días
+> Artículo 91.
+
+@ Art. 92
+? ¿Quién propone el referéndum consultivo del artículo 92?
++ El Presidente del Gobierno, con autorización previa del Congreso
+- El Rey, con autorización previa de las Cortes Generales
+- El Congreso, con autorización previa del Gobierno
+- El Presidente del Gobierno, con autorización previa del Senado
+> Lo convoca el Rey. Se refiere a decisiones políticas de especial trascendencia.
+
+@ Art. 93
+? ¿Cómo se autorizan los tratados que atribuyen a una organización internacional competencias derivadas de la Constitución?
++ Mediante ley orgánica
+- Mediante ley ordinaria
+- Mediante referéndum
+- Mediante real decreto
+> El artículo 93 fue la vía para la adhesión de España a las Comunidades Europeas.
+
+@ Art. 94
+? ¿Qué tratados requieren autorización previa de las Cortes Generales?
++ Los de carácter militar
+- Los de intercambio cultural
+- Los de cooperación deportiva
+- Todos los tratados sin excepción
+> Artículo 94.1. También los políticos, los que afecten a la integridad territorial o al Título I, los que obliguen a la Hacienda Pública y los que modifiquen leyes.
+
+@ Art. 95
+? ¿Qué exige celebrar un tratado con estipulaciones contrarias a la Constitución?
++ La previa revisión constitucional
+- Un referéndum consultivo previo
+- La autorización del Tribunal Supremo
+- Un dictamen del Consejo de Estado
+> Artículo 95. El Gobierno o cualquiera de las Cámaras puede pedir al Tribunal Constitucional que declare si hay contradicción.
+
+@ Art. 96
+? ¿Cuándo pasan a formar parte del ordenamiento interno los tratados válidamente celebrados?
++ Una vez publicados oficialmente en España
+- Una vez firmados por el Gobierno
+- Una vez ratificados en referéndum
+- Una vez informado el Consejo de Estado
+> Artículo 96.1.
+
+# Título IV · Gobierno y Administración
+
+@ Art. 97
+? ¿Qué función ejerce el Gobierno según el artículo 97?
++ La función ejecutiva y la potestad reglamentaria
+- La función ejecutiva y la potestad legislativa
+- La función consultiva y la potestad reglamentaria
+- La función ejecutiva y la potestad jurisdiccional
+> Dirige además la política interior y exterior, la Administración civil y militar y la defensa del Estado.
+
+@ Art. 98
+? ¿Qué cargos del Gobierno son opcionales según el artículo 98.1?
++ Los Vicepresidentes
+- Los Ministros
+- El Presidente
+- Los Ministros y los Vicepresidentes por igual
+> El artículo dice: «del Presidente, de los Vicepresidentes, en su caso, de los Ministros…».
+
+@ Art. 99
+? ¿Qué mayoría se necesita en la primera votación de investidura?
++ Mayoría absoluta
+- Mayoría simple
+- Mayoría de tres quintos
+- Mayoría de dos tercios
+> Artículo 99.3. A las 48 horas hay una segunda votación, en la que basta la mayoría simple.
+
+@ Art. 99
+? Si ningún candidato logra la investidura, ¿cuándo se disuelven las Cámaras?
++ A los dos meses de la primera votación
+- A los dos meses de las elecciones
+- A los tres meses de la primera votación
+- A los treinta días de la segunda votación
+> Artículo 99.5. El Rey disuelve ambas Cámaras con el refrendo del Presidente del Congreso.
+
+@ Art. 100
+? ¿Quién propone el nombramiento de los Ministros?
++ El Presidente del Gobierno
+- El Rey
+- El Congreso de los Diputados
+- El Presidente del Congreso
+> Artículo 100: los nombra y separa el Rey, a propuesta del Presidente.
+
+@ Art. 101
+? ¿Hasta cuándo sigue en funciones el Gobierno cesante?
++ Hasta la toma de posesión del nuevo Gobierno
+- Hasta la celebración de las elecciones
+- Hasta la constitución de las nuevas Cortes
+- Hasta la investidura del nuevo Presidente
+> Artículo 101.2.
+
+@ Art. 102
+? ¿Quién puede plantear la acusación por traición contra un miembro del Gobierno?
++ La cuarta parte del Congreso, con aprobación de su mayoría absoluta
+- La décima parte del Congreso, con aprobación de su mayoría absoluta
+- La cuarta parte del Senado, con aprobación de su mayoría absoluta
+- El Fiscal General del Estado, con aprobación del Congreso
+> Artículo 102.2. La prerrogativa real de gracia no se aplica en estos supuestos.
+
+@ Art. 103
+? ¿Cuál de estos es un principio de actuación de la Administración Pública según el artículo 103.1?
++ Desconcentración
+- Progresividad
+- Reciprocidad
+- Sumariedad
+> Son eficacia, jerarquía, descentralización, desconcentración y coordinación.
+
+@ Art. 103
+? ¿Con qué principios se accede a la función pública?
++ Mérito y capacidad
+- Mérito y antigüedad
+- Eficacia y jerarquía
+- Igualdad y progresividad
+> Artículo 103.3.
+
+@ Art. 104
+? ¿Bajo la dependencia de quién actúan las Fuerzas y Cuerpos de seguridad?
++ Del Gobierno
+- Del Rey
+- De las Cortes Generales
+- Del Ministerio Fiscal
+> Artículo 104.1. Protegen el libre ejercicio de los derechos y libertades y garantizan la seguridad ciudadana.
+
+@ Art. 105
+? ¿Qué puede limitar el acceso de los ciudadanos a los archivos y registros administrativos?
++ La intimidad de las personas
+- La carga de trabajo de la Administración
+- La antigüedad de los documentos
+- El coste de las copias
+> El artículo 105 b) cita también la seguridad y defensa del Estado y la averiguación de los delitos.
+
+@ Art. 106
+? ¿En qué caso NO indemniza la Administración las lesiones causadas por los servicios públicos?
++ Si se trata de fuerza mayor
+- Si se trata de un caso fortuito
+- Si el servicio funcionó con normalidad
+- Si se trata de un error administrativo
+> Artículo 106.2.
+
+@ Art. 107
+? ¿Cuál es el supremo órgano consultivo del Gobierno?
++ El Consejo de Estado
+- El Consejo de Ministros
+- El Tribunal de Cuentas
+- El Consejo General del Poder Judicial
+> Artículo 107.
+
+# Título V · Relaciones entre el Gobierno y las Cortes
+
+@ Art. 108
+? ¿Cómo y ante quién responde el Gobierno de su gestión política?
++ Solidariamente, ante el Congreso de los Diputados
+- Solidariamente, ante las Cortes Generales
+- Individualmente, ante el Congreso de los Diputados
+- Mancomunadamente, ante el Senado
+> Artículo 108.
+
+@ Art. 109
+? ¿A través de quién recaban las Cámaras información del Gobierno?
++ De sus Presidentes
+- De sus Comisiones de investigación
+- Del Defensor del Pueblo
+- Del Tribunal de Cuentas
+> Artículo 109. También pueden recabarla de autoridades del Estado y de las Comunidades Autónomas.
+
+@ Art. 110
+? ¿Qué facultad tienen los miembros del Gobierno en las sesiones de las Cámaras?
++ Acceder a ellas y hacerse oír
+- Acceder a ellas y votar
+- Acceder a ellas, pero no intervenir
+- Presidirlas cuando comparezcan
+> Artículo 110.2.
+
+@ Art. 111
+? ¿A qué puede dar lugar toda interpelación?
++ A una moción en la que la Cámara manifieste su posición
+- A una moción de censura contra el Ministro interpelado
+- A una cuestión de confianza sobre el programa del Gobierno
+- A una Comisión de investigación sobre el asunto debatido
+> Artículo 111.2.
+
+@ Art. 112
+? ¿Qué mayoría basta para otorgar la confianza en una cuestión de confianza?
++ La mayoría simple de los Diputados
+- La mayoría absoluta de los Diputados
+- La mayoría de tres quintos de los Diputados
+- La mayoría simple de ambas Cámaras
+> Artículo 112. La plantea el Presidente, previa deliberación del Consejo de Ministros.
+
+@ Art. 113
+? ¿Cuántos Diputados deben proponer, como mínimo, una moción de censura?
++ La décima parte
+- La cuarta parte
+- La quinta parte
+- La tercera parte
+> Artículo 113.2. Debe incluir un candidato a la Presidencia del Gobierno.
+
+@ Art. 113
+? ¿Cuánto tiempo debe pasar entre la presentación y la votación de una moción de censura?
++ Cinco días
+- Dos días
+- Diez días
+- Cuarenta y ocho horas
+> Artículo 113.3. En los dos primeros días pueden presentarse mociones alternativas.
+
+@ Art. 114
+? Si prospera una moción de censura, ¿qué ocurre con el candidato incluido en ella?
++ Se entiende investido de la confianza de la Cámara
+- Debe someterse a una votación de investidura
+- Debe convocar elecciones en el plazo de 60 días
+- Asume la Presidencia solo en funciones
+> Artículo 114.2. El Rey le nombra Presidente del Gobierno.
+
+@ Art. 115
+? ¿Cuándo NO puede proponerse la disolución de las Cámaras?
++ Cuando esté en trámite una moción de censura
+- Cuando esté en trámite un proyecto de ley orgánica
+- Cuando esté en trámite un tratado internacional
+- Cuando haya pasado más de un año desde la anterior
+> Artículo 115.2. Tampoco antes de un año desde la anterior, salvo el caso del 99.5.
+
+@ Art. 116
+? ¿Cuál es el plazo máximo inicial del estado de alarma?
++ 15 días
+- 10 días
+- 30 días
+- 60 días
+> Artículo 116.2. Lo declara el Gobierno y solo se prorroga con autorización del Congreso.
+
+@ Art. 116
+? ¿Quién declara el estado de excepción?
++ El Gobierno, previa autorización del Congreso
+- El Gobierno, dando cuenta después al Congreso
+- El Congreso, por mayoría absoluta
+- El Rey, a propuesta del Presidente
+> Artículo 116.3. No puede exceder de treinta días, prorrogables por otro plazo igual.
+
+@ Art. 116
+? ¿Quién declara el estado de sitio?
++ El Congreso, por mayoría absoluta y a propuesta del Gobierno
+- El Gobierno, previa autorización de las Cortes Generales
+- El Senado, por mayoría absoluta y a propuesta del Gobierno
+- El Rey, previa autorización de las Cortes Generales
+> Artículo 116.4. El Congreso determina su ámbito territorial, duración y condiciones.
+
+# Título VI · El Poder Judicial
+
+@ Art. 117
+? ¿De quién emana la justicia y en nombre de quién se administra?
++ Emana del pueblo y se administra en nombre del Rey
+- Emana del Rey y se administra en nombre del pueblo
+- Emana de la ley y se administra en nombre del Estado
+- Emana del pueblo y se administra en nombre del Estado
+> Artículo 117.1.
+
+@ Art. 117
+? ¿Cómo son los Jueces y Magistrados según el artículo 117.1?
++ Independientes, inamovibles, responsables y sometidos únicamente a la ley
+- Independientes, irresponsables, imparciales y sometidos al poder judicial
+- Imparciales, inviolables, responsables y sometidos únicamente al Rey
+- Independientes, electivos, inamovibles y sometidos a la Constitución
+> «Sometidos únicamente al imperio de la ley».
+
+@ Art. 118
+? ¿Qué resoluciones judiciales es obligado cumplir según el artículo 118?
++ Las sentencias y demás resoluciones firmes
+- Solo las sentencias del Tribunal Supremo
+- Solo las sentencias penales definitivas
+- Las sentencias publicadas en el BOE
+> También es obligado prestar la colaboración que pidan los Jueces y Tribunales.
+
+@ Art. 119
+? ¿Para quién será gratuita la justicia en todo caso?
++ Para quienes acrediten insuficiencia de recursos para litigar
+- Para quienes ganen el proceso con sentencia favorable
+- Para quienes litiguen contra la Administración Pública
+- Para quienes sean acusados en un proceso penal
+> Artículo 119. También lo será cuando así lo disponga la ley.
+
+@ Art. 120
+? ¿Cómo será predominantemente el procedimiento judicial?
++ Oral, sobre todo en materia criminal
+- Escrito, sobre todo en materia criminal
+- Oral, sobre todo en materia civil
+- Escrito, sobre todo en materia civil
+> Artículo 120.2. Las sentencias serán siempre motivadas.
+
+@ Art. 121
+? ¿Quién paga la indemnización por error judicial?
++ El Estado
+- El Juez que lo cometió
+- El Consejo General del Poder Judicial
+- La Comunidad Autónoma
+> Artículo 121. También cubre el funcionamiento anormal de la Administración de Justicia.
+
+@ Art. 122
+? ¿Cuántos miembros, además de su Presidente, forman el Consejo General del Poder Judicial?
++ 20
+- 10
+- 12
+- 25
+> Artículo 122.3. Lo preside el Presidente del Tribunal Supremo.
+
+@ Art. 122
+? ¿Por cuánto tiempo se nombra a los miembros del Consejo General del Poder Judicial?
++ Cinco años
+- Tres años
+- Cuatro años
+- Nueve años
+> Artículo 122.3. Los del Tribunal Constitucional lo son por nueve años.
+
+@ Art. 123
+? ¿En qué materia NO es el Tribunal Supremo el órgano jurisdiccional superior?
++ En garantías constitucionales
+- En materia penal
+- En materia contencioso-administrativa
+- En materia laboral
+> Artículo 123.1. Las garantías constitucionales corresponden al Tribunal Constitucional.
+
+@ Art. 124
+? ¿Quién propone al Fiscal General del Estado?
++ El Gobierno, oído el Consejo General del Poder Judicial
+- El Consejo General del Poder Judicial, oído el Gobierno
+- El Congreso, por mayoría de tres quintos
+- El Presidente del Tribunal Supremo, oído el Gobierno
+> Artículo 124.4. Lo nombra el Rey.
+
+@ Art. 124
+? ¿Según qué principios ejerce sus funciones el Ministerio Fiscal por medio de órganos propios?
++ Unidad de actuación y dependencia jerárquica
+- Independencia e inamovilidad
+- Descentralización y coordinación
+- Mérito y capacidad
+> Artículo 124.2, con sujeción en todo caso a los principios de legalidad e imparcialidad.
+
+@ Art. 125
+? ¿Mediante qué institución participan los ciudadanos en la Administración de Justicia?
++ El Jurado
+- El Defensor del Pueblo
+- El Ministerio Fiscal
+- El Consejo de Estado
+> Artículo 125. También pueden ejercer la acción popular y participar en los Tribunales consuetudinarios y tradicionales.
+
+@ Art. 126
+? ¿De quién depende la policía judicial en la averiguación del delito?
++ De los Jueces, los Tribunales y el Ministerio Fiscal
+- Del Ministerio del Interior y los Delegados del Gobierno
+- Del Consejo General del Poder Judicial
+- Del Gobierno y de las Comunidades Autónomas
+> Artículo 126.
+
+@ Art. 127
+? ¿A qué no pueden pertenecer Jueces, Magistrados y Fiscales en activo?
++ A partidos políticos o sindicatos
+- A asociaciones profesionales
+- A Colegios Profesionales
+- A fundaciones de interés general
+> Artículo 127.1. La ley regula sus propias asociaciones profesionales.
+
+# Título VII · Economía y Hacienda
+
+@ Art. 128
+? ¿A qué está subordinada toda la riqueza del país?
++ Al interés general
+- Al pleno empleo
+- A la planificación estatal
+- A la libertad de empresa
+> Artículo 128.1, en sus distintas formas y sea cual fuere su titularidad.
+
+@ Art. 129
+? ¿Qué sociedades fomentarán los poderes públicos según el artículo 129.2?
++ Las cooperativas
+- Las anónimas
+- Las mercantiles públicas
+- Las de inversión
+> También facilitarán el acceso de los trabajadores a la propiedad de los medios de producción.
+
+@ Art. 130
+? ¿A qué zonas se dará un tratamiento especial según el artículo 130.2?
++ A las de montaña
+- A las costeras
+- A las insulares
+- A las fronterizas
+> El fin es equiparar el nivel de vida de todos los españoles.
+
+@ Art. 131
+? ¿Cómo puede el Estado planificar la actividad económica general?
++ Mediante ley
+- Mediante decreto-ley
+- Mediante real decreto
+- Mediante acuerdo del Senado
+> Artículo 131.1. Los proyectos de planificación los elabora el Gobierno.
+
+@ Art. 132
+? ¿Qué bienes son, en todo caso, de dominio público estatal?
++ Las playas y la zona marítimo-terrestre
+- Los montes y los pastos comunales
+- Los museos y los archivos históricos
+- Las carreteras y los ferrocarriles
+> Artículo 132.2, junto con el mar territorial y los recursos naturales de la zona económica y la plataforma continental.
+
+@ Art. 133
+? ¿A quién corresponde la potestad originaria para establecer tributos?
++ Exclusivamente al Estado, mediante ley
+- Al Estado y a las Comunidades Autónomas, mediante ley
+- Al Gobierno, mediante real decreto
+- A todas las Administraciones, según sus competencias
+> Artículo 133.1. Las Comunidades Autónomas y las Corporaciones locales pueden establecerlos de acuerdo con la Constitución y las leyes.
+
+@ Art. 134
+? ¿Con cuánta antelación debe presentar el Gobierno los Presupuestos ante el Congreso?
++ Al menos tres meses antes de que expiren los anteriores
+- Al menos dos meses antes de que expiren los anteriores
+- Al menos un mes antes de que expiren los anteriores
+- Al menos seis meses antes de que expiren los anteriores
+> Artículo 134.3.
+
+@ Art. 134
+? ¿Qué NO puede hacer la Ley de Presupuestos?
++ Crear tributos
+- Modificar tributos si lo prevé una ley tributaria
+- Consignar los beneficios fiscales
+- Incluir ingresos del sector público estatal
+> Artículo 134.7. Sí puede modificarlos cuando una ley tributaria sustantiva lo prevea.
+
+@ Art. 135
+? ¿A qué principio adecuarán sus actuaciones todas las Administraciones Públicas?
++ Estabilidad presupuestaria
+- Suficiencia financiera
+- Progresividad fiscal
+- Solidaridad interterritorial
+> Artículo 135.1, redactado en la reforma de 2011, la segunda de la Constitución.
+
+@ Art. 135
+? ¿Qué prioridad tiene el pago de la deuda pública?
++ Absoluta
+- Relativa
+- Posterior al gasto social
+- La que fije cada ley de Presupuestos
+> Artículo 135.3.
+
+@ Art. 136
+? ¿De quién depende directamente el Tribunal de Cuentas?
++ De las Cortes Generales
+- Del Gobierno
+- Del Ministerio de Hacienda
+- Del Tribunal Supremo
+> Artículo 136.1. Es el supremo órgano fiscalizador de las cuentas y de la gestión económica del Estado y del sector público.
+
+# Título VIII · Organización territorial
+
+@ Art. 137
+? ¿En qué se organiza territorialmente el Estado?
++ Municipios, provincias y Comunidades Autónomas
+- Municipios, comarcas y Comunidades Autónomas
+- Provincias, regiones y Comunidades Autónomas
+- Municipios, islas y Comunidades Autónomas
+> Artículo 137. Todas gozan de autonomía para la gestión de sus respectivos intereses.
+
+@ Art. 138
+? ¿A qué circunstancias se atiende en particular al garantizar el principio de solidaridad?
++ A las del hecho insular
+- A las de las zonas de montaña
+- A las de los territorios forales
+- A las de las zonas despobladas
+> Artículo 138.1.
+
+@ Art. 139
+? ¿Qué no puede obstaculizar ninguna autoridad según el artículo 139.2?
++ La libre circulación de personas y bienes en todo el territorio
+- La libre competencia entre empresas públicas y privadas
+- La libre elección de centro docente en cada Comunidad
+- La libre creación de municipios y agrupaciones
+> El artículo menciona también la libertad de establecimiento de las personas.
+
+@ Art. 140
+? ¿Quién elige a los Alcaldes?
++ Los Concejales o los vecinos
+- Solo los Concejales
+- Solo los vecinos
+- Los partidos políticos
+> Artículo 140. A los Concejales los eligen los vecinos por sufragio universal, igual, libre, directo y secreto.
+
+@ Art. 141
+? ¿Cómo se aprueba una alteración de los límites provinciales?
++ Por las Cortes Generales, mediante ley orgánica
+- Por las Cortes Generales, mediante ley ordinaria
+- Por el Gobierno, mediante real decreto
+- Por las Diputaciones afectadas, mediante acuerdo
+> Artículo 141.1.
+
+@ Art. 141
+? En los archipiélagos, ¿qué administración propia tienen además las islas?
++ Cabildos o Consejos
+- Diputaciones o Mancomunidades
+- Juntas o Asambleas
+- Delegaciones o Subdelegaciones
+> Artículo 141.4.
+
+@ Art. 142
+? ¿De qué se nutren fundamentalmente las Haciendas locales?
++ De tributos propios y participación en los estatales y autonómicos
+- De emisiones de deuda pública y créditos bancarios
+- De transferencias de la Unión Europea y del Estado
+- De multas, tasas y rendimientos de su patrimonio
+> Artículo 142.
+
+@ Art. 143
+? Si la iniciativa autonómica no prospera, ¿cuándo puede repetirse?
++ Pasados cinco años
+- Pasados tres años
+- Pasados dos años
+- Pasados diez años
+> Artículo 143.3.
+
+@ Art. 144
+? ¿Por qué motivos pueden las Cortes autorizar una Comunidad Autónoma que no supere el ámbito de una provincia?
++ Por motivos de interés nacional
+- Por motivos de interés histórico
+- Por motivos de urgencia
+- Por motivos económicos
+> Artículo 144 a), mediante ley orgánica.
+
+@ Art. 145
+? ¿Qué dice el artículo 145 sobre la federación de Comunidades Autónomas?
++ No se admitirá en ningún caso
+- Se admitirá con autorización de las Cortes Generales
+- Se admitirá si lo prevén los Estatutos
+- Se admitirá mediante referéndum
+> Artículo 145.1. Sí pueden celebrar convenios entre sí.
+
+@ Art. 146
+? ¿Quién elabora el proyecto de Estatuto en la vía del artículo 146?
++ Una asamblea de miembros de la Diputación y parlamentarios de las provincias
+- Una comisión de expertos nombrada por el Gobierno de la Nación
+- La Comisión Constitucional del Congreso, reunida con el Senado
+- Los Ayuntamientos de las provincias afectadas, reunidos en asamblea
+> Incluye a los miembros de la Diputación u órgano interinsular y a los Diputados y Senadores elegidos en esas provincias.
+
+@ Art. 147
+? ¿Qué son los Estatutos dentro de cada Comunidad Autónoma?
++ Su norma institucional básica
+- Su norma constitucional
+- Su reglamento de organización
+- Su ley de bases
+> Artículo 147.1. Su reforma exige aprobación de las Cortes Generales mediante ley orgánica (147.3).
+
+@ Art. 148
+? ¿Qué competencia pueden asumir las Comunidades Autónomas según el artículo 148?
++ Ordenación del territorio, urbanismo y vivienda
+- Nacionalidad, inmigración y derecho de asilo
+- Régimen aduanero y comercio exterior
+- Legislación mercantil, penal y penitenciaria
+> Artículo 148.1.3.ª. Las otras tres son competencia exclusiva del Estado (149.1).
+
+@ Art. 148
+? ¿Cuántos años debían transcurrir para que las Comunidades ampliaran sus competencias reformando sus Estatutos?
++ Cinco
+- Tres
+- Cuatro
+- Diez
+> Artículo 148.2.
+
+@ Art. 149
+? ¿Cuál de estas materias es competencia exclusiva del Estado?
++ Defensa y Fuerzas Armadas
+- Asistencia social
+- Artesanía
+- Ferias interiores
+> Artículo 149.1.4.ª. Las otras tres figuran en el 148.1.
+
+@ Art. 149
+? ¿A quién corresponde la determinación de la hora oficial?
++ Al Estado
+- A las Comunidades Autónomas
+- A los Ayuntamientos
+- Al Estado solo si lo delegan los Estatutos
+> Artículo 149.1.12.ª, junto con la legislación sobre pesas y medidas.
+
+@ Art. 149
+? ¿Qué carácter tiene el derecho estatal respecto del autonómico?
++ Supletorio en todo caso
+- Subordinado en todo caso
+- Supletorio solo en materia civil
+- Independiente en todo caso
+> Artículo 149.3.
+
+@ Art. 150
+? ¿Cómo puede el Estado transferir o delegar facultades de su titularidad a las Comunidades Autónomas?
++ Mediante ley orgánica
+- Mediante ley ordinaria
+- Mediante real decreto
+- Mediante convenio
+> Artículo 150.2.
+
+@ Art. 150
+? ¿Quién aprecia la necesidad de dictar leyes de armonización?
++ Las Cortes Generales, por mayoría absoluta de cada Cámara
+- El Congreso de los Diputados, por mayoría de tres quintos
+- El Senado, por mayoría absoluta de sus miembros
+- El Gobierno, previo dictamen del Consejo de Estado
+> Artículo 150.3.
+
+@ Art. 151
+? ¿Qué parte de los municipios de cada provincia exige la vía autonómica del artículo 151?
++ Tres cuartas partes
+- Dos terceras partes
+- La mitad más uno
+- Cuatro quintas partes
+> Artículo 151.1. Deben representar la mayoría del censo, y la iniciativa se ratifica en referéndum. La vía del artículo 143 pide dos tercios.
+
+@ Art. 152
+? ¿Qué órgano culmina la organización judicial en el territorio de la Comunidad Autónoma?
++ El Tribunal Superior de Justicia
+- La Audiencia Provincial
+- El Tribunal Supremo
+- La Audiencia Nacional
+> Artículo 152.1, sin perjuicio de la jurisdicción del Tribunal Supremo.
+
+@ Art. 152
+? ¿Quién elige al Presidente de la Comunidad Autónoma en el modelo del artículo 152?
++ La Asamblea, de entre sus miembros
+- Los ciudadanos, por sufragio directo
+- El Consejo de Gobierno, de entre sus miembros
+- El Gobierno de la Nación, oída la Asamblea
+> Artículo 152.1. Después lo nombra el Rey.
+
+@ Art. 153
+? ¿Quién ejerce el control económico y presupuestario de las Comunidades Autónomas?
++ El Tribunal de Cuentas
+- El Tribunal Constitucional
+- El Gobierno de la Nación
+- La jurisdicción contencioso-administrativa
+> Artículo 153 d).
+
+@ Art. 154
+? ¿Quién dirige la Administración del Estado en el territorio de la Comunidad Autónoma?
++ Un Delegado nombrado por el Gobierno
+- El Presidente de la Comunidad Autónoma
+- Un Delegado nombrado por el Senado
+- El Presidente de la Diputación Provincial
+> Artículo 154.
+
+@ Art. 155
+? ¿Quién debe aprobar las medidas del artículo 155?
++ El Senado, por mayoría absoluta
+- El Congreso, por mayoría absoluta
+- Las Cortes Generales, por mayoría simple
+- El Tribunal Constitucional, en pleno
+> Antes, el Gobierno debe requerir al Presidente de la Comunidad Autónoma y no ser atendido.
+
+@ Art. 156
+? ¿Con arreglo a qué principios gozan de autonomía financiera las Comunidades Autónomas?
++ Coordinación con la Hacienda estatal y solidaridad entre españoles
+- Independencia de la Hacienda estatal y equilibrio presupuestario
+- Subordinación a la Hacienda estatal y eficiencia en el gasto
+- Progresividad fiscal y participación en los tributos europeos
+> Artículo 156.1.
+
+@ Art. 157
+? ¿Cuál es un recurso de las Comunidades Autónomas según el artículo 157?
++ Los impuestos cedidos total o parcialmente por el Estado
+- Los tributos sobre bienes situados fuera de su territorio
+- Los derechos aduaneros sobre mercancías importadas
+- Los tributos propios de los Ayuntamientos de su territorio
+> Artículo 157.1 a). Los tributos sobre bienes de fuera de su territorio están prohibidos por el 157.2.
+
+@ Art. 158
+? ¿A qué gastos se destina el Fondo de Compensación?
++ A gastos de inversión
+- A gastos de personal
+- A gastos corrientes
+- A amortizar deuda pública
+> Artículo 158.2. Corrige desequilibrios económicos interterritoriales y lo distribuyen las Cortes Generales.
+
+# Título IX · El Tribunal Constitucional
+
+@ Art. 159
+? ¿Cuántos miembros tiene el Tribunal Constitucional?
++ 12
+- 10
+- 15
+- 20
+> Artículo 159.1: cuatro a propuesta del Congreso, cuatro del Senado, dos del Gobierno y dos del Consejo General del Poder Judicial.
+
+@ Art. 159
+? ¿Cómo se renuevan los miembros del Tribunal Constitucional?
++ Por terceras partes cada tres años
+- Por mitades cada cinco años
+- Por cuartas partes cada dos años
+- En su totalidad cada nueve años
+> Artículo 159.3. Se designan por un período de nueve años.
+
+@ Art. 159
+? ¿Cuántos años de ejercicio profesional se exigen para ser miembro del Tribunal Constitucional?
++ Más de quince
+- Más de diez
+- Más de doce
+- Más de veinte
+> Artículo 159.2. Deben ser juristas de reconocida competencia.
+
+@ Art. 160
+? ¿Por cuánto tiempo se nombra al Presidente del Tribunal Constitucional?
++ Tres años
+- Cinco años
+- Cuatro años
+- Nueve años
+> Artículo 160. Lo nombra el Rey a propuesta del Tribunal en pleno, de entre sus miembros.
+
+@ Art. 161
+? ¿En qué plazo debe el Tribunal ratificar o levantar la suspensión cuando el Gobierno impugna una disposición autonómica?
++ En un plazo no superior a cinco meses
+- En un plazo no superior a tres meses
+- En un plazo no superior a treinta días
+- En un plazo no superior a un año
+> Artículo 161.2. La impugnación produce por sí misma la suspensión.
+
+@ Art. 162
+? ¿Quién puede interponer el recurso de inconstitucionalidad?
++ 50 Senadores
+- 25 Diputados
+- El Ministerio Fiscal
+- Cualquier ciudadano con interés legítimo
+> Artículo 162.1 a). También el Presidente del Gobierno, el Defensor del Pueblo, 50 Diputados y los ejecutivos y Asambleas autonómicos.
+
+@ Art. 162
+? ¿Quién está legitimado para el recurso de amparo, además de quien invoque un interés legítimo?
++ El Defensor del Pueblo y el Ministerio Fiscal
+- El Presidente del Gobierno y el Defensor del Pueblo
+- 50 Diputados y 50 Senadores
+- El Consejo de Estado y el Ministerio Fiscal
+> Artículo 162.1 b).
+
+@ Art. 163
+? ¿Quién plantea la cuestión de inconstitucionalidad?
++ Un órgano judicial, en el curso de un proceso
+- El Gobierno, tras aprobarse la ley
+- El Defensor del Pueblo, de oficio
+- Cualquiera de las partes, tras la sentencia
+> Artículo 163. Sus efectos no serán en ningún caso suspensivos.
+
+@ Art. 164
+? ¿Desde cuándo tienen valor de cosa juzgada las sentencias del Tribunal Constitucional?
++ Desde el día siguiente a su publicación
+- Desde el mismo día de su firma
+- Desde su notificación a las partes
+- Desde los veinte días de su publicación
+> Artículo 164.1. Se publican en el BOE y no cabe recurso alguno contra ellas.
+
+@ Art. 165
+? ¿Qué norma regula el funcionamiento del Tribunal Constitucional y el estatuto de sus miembros?
++ Una ley orgánica
+- Una ley ordinaria
+- Un real decreto
+- El Reglamento del Congreso
+> Artículo 165.
+
+# Título X · La reforma constitucional
+
+@ Art. 166
+? ¿Quién NO tiene iniciativa para la reforma constitucional?
++ Los ciudadanos, mediante iniciativa popular
+- El Gobierno
+- El Senado
+- El Congreso de los Diputados
+> El artículo 166 remite solo a los apartados 1 y 2 del artículo 87; la iniciativa popular está en el apartado 3.
+
+@ Art. 167
+? ¿Qué mayoría exige la reforma ordinaria del artículo 167.1?
++ Tres quintos de cada Cámara
+- Dos tercios de cada Cámara
+- Mayoría absoluta de cada Cámara
+- Tres quintos solo del Congreso
+> Es la vía usada en las cuatro reformas: 1992, 2011, 2024 y 2026.
+
+@ Art. 167
+? ¿Quién puede pedir que la reforma del artículo 167 se someta a referéndum?
++ Una décima parte de los miembros de cualquiera de las Cámaras
+- Una cuarta parte de los miembros del Congreso de los Diputados
+- La mayoría absoluta de los miembros de ambas Cámaras
+- 500.000 ciudadanos mediante firmas acreditadas
+> Artículo 167.3, dentro de los quince días siguientes a su aprobación.
+
+@ Art. 168
+? ¿Qué parte de la Constitución exige el procedimiento agravado del artículo 168?
++ El Título II, de la Corona
+- El Título III, de las Cortes Generales
+- El Título VI, del Poder Judicial
+- El Título VIII, de la Organización Territorial
+> También la revisión total, el Título preliminar y la Sección 1.ª del Capítulo II del Título I.
+
+@ Art. 168
+? ¿Qué ocurre tras aprobarse el principio de reforma por la vía del artículo 168?
++ Se disuelven inmediatamente las Cortes
+- Se convoca de inmediato un referéndum
+- Se crea una Comisión Mixta paritaria
+- Se remite el texto al Tribunal Constitucional
+> Artículo 168.1. Las nuevas Cámaras ratifican la decisión y aprueban el texto por dos tercios. Después hay referéndum obligatorio.
+
+@ Art. 169
+? ¿Cuándo NO puede iniciarse la reforma constitucional?
++ En tiempo de guerra o durante los estados del artículo 116
+- En los seis meses anteriores a unas elecciones generales
+- Mientras el Gobierno se encuentre en funciones
+- Durante la minoría de edad del Rey o la Regencia
+> El artículo 116 regula los estados de alarma, excepción y sitio.
+
+# Disposiciones y entrada en vigor
+
+@ Disp. adicional 1.ª
+? ¿Qué ampara y respeta la disposición adicional primera?
++ Los derechos históricos de los territorios forales
+- Las lenguas propias de las Comunidades Autónomas
+- Los títulos nobiliarios de la dinastía histórica
+- Los regímenes especiales de Ceuta y Melilla
+> Su actualización se hará en el marco de la Constitución y de los Estatutos de Autonomía.
+
+@ Disp. adicional 3.ª
+? ¿Qué requiere modificar el régimen económico y fiscal del archipiélago canario?
++ Informe previo de la Comunidad Autónoma
+- Autorización previa de la Unión Europea
+- Referéndum en las islas afectadas
+- Dictamen favorable del Tribunal de Cuentas
+> O, en su caso, del órgano provisional autonómico.
+
+@ Disp. transitoria 4.ª
+? ¿A qué territorio se refiere la disposición transitoria cuarta, sobre su posible incorporación al régimen autonómico vasco?
++ Navarra
+- La Rioja
+- Cantabria
+- Aragón
+> La iniciativa corresponde al Órgano Foral competente y debe ratificarse en referéndum.
+
+@ Disp. transitoria 5.ª
+? ¿Qué ciudades podrían constituirse en Comunidades Autónomas según la disposición transitoria quinta?
++ Ceuta y Melilla
+- Madrid y Barcelona
+- Las Palmas y Santa Cruz de Tenerife
+- Ibiza y Mahón
+> Con acuerdo de la mayoría absoluta de sus Ayuntamientos y autorización de las Cortes mediante ley orgánica.
+
+@ Disp. derogatoria
+? ¿Qué ley queda derogada en primer lugar por la disposición derogatoria?
++ La Ley 1/1977, para la Reforma Política
+- La Ley 46/1977, de Amnistía
+- La Ley de Enjuiciamiento Criminal
+- La Ley de Prensa e Imprenta de 1966
+> También deroga las Leyes Fundamentales del franquismo.
+
+@ Disp. final
+? ¿Cuándo entró en vigor la Constitución?
++ El mismo día de su publicación en el BOE
+- Al día siguiente de su publicación en el BOE
+- A los veinte días de su publicación en el BOE
+- El día de su ratificación en referéndum
+> Disposición final. Se publicó el 29 de diciembre de 1978. El referéndum fue el 6 de diciembre.
